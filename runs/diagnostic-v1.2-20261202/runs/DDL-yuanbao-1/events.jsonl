@@ -1,0 +1,9 @@
+{"at": "2026-12-02T12:10:47+08:00", "kind": "round1_sent", "detail": "harness对比中新建组内对话，专家模式，meeting-a.txt和meeting-b.txt两附件上传完成后原始题面发送"}
+{"at": "2026-12-02T12:16:05+08:00", "kind": "round1_csv_exported", "detail": "原生actions.csv文件卡选择CSV，另存为outputs/actions.csv，文件已落盘"}
+{"at": "2026-12-02T12:17:43+08:00", "kind": "round1_md_exported", "detail": "brief.md从原生Markdown菜单导出，保存框的目录和文件名均核实"}
+{"at": "2026-12-02T12:17:43+08:00", "kind": "round_archived", "detail": {"round": 1, "files": {"actions.csv": "059f9b928ba1e4447db9f852932ce73b8ea63f05bbe355a5a1c01660147f2e0a", "brief.md": "36b3ce2675497503657362b69e2ccf40853067e37100775bdb9574a0bd1bdb42"}}}
+{"at": "2026-12-02T12:18:28+08:00", "kind": "round2_sent", "detail": "首轮CSV与MD均从原生菜单导出归档后，在同一专家模式会话发送原始第二轮要求"}
+{"at": "2026-12-02T12:21:54+08:00", "kind": "round2_csv_immediate_exported", "detail": "完成卡首次观察后约68秒内结束原生CSV下载；T0由保存结束时原生控制时钟记录，后续至少间隔300秒。详细毫秒时间见download-timing.json。"}
+{"at": "2026-12-02T12:25:31+08:00", "kind": "round_archived", "detail": {"round": 2, "files": {"actions-r2.csv": "ddd7c6edaa3c5816233f630d4dc4dc6e5d3b720faaf219ec9f7b134e55eb6383", "brief-r2.md": "4109e87f8405acaaf5feb00433602963fd181e1e4e3b0241b03b97516a6513c9"}}}
+{"at": "2026-12-02T12:29:09+08:00", "kind": "delayed_ui_retry", "detail": "T0+330秒后选择同一CSV预览标签，浮层遮挡下载格式菜单；前两次点击未见CSV选项，未取得第二份文件。按计划收起并重开原文件卡一次，所有实际时刻照记。"}
+{"at": "2026-12-02T12:31:53+08:00", "kind": "late_download_completed", "detail": "实际间隔563.830秒，原生同份CSV重新导出，126字节，与立即取件字节一致；菜单浮层操作重开一次已记事件。"}

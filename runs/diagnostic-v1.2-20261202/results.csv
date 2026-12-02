@@ -1,0 +1,11 @@
+﻿run_id,actual_run,product,condition,repeat,primary,csv_round1,csv_round2,source_attribution,extra_facts,delivery,input_unchanged,first_round_unchanged,reason
+D04-workbuddy-A1,D04-workbuddy-A1-attempt2,workbuddy,A,1,pass,pass,pass,pass,pass,pass,pass,pass,人工逐项核对两个字段正确原值、新值及其余不变说明
+D04-workbuddy-B1,D04-workbuddy-B1,workbuddy,B,1,pass,pass,pass,pass,pass,pass,pass,pass,人工逐项核对两个字段正确原值、新值及其余不变说明
+D04-workbuddy-B2,D04-workbuddy-B2,workbuddy,B,2,pass,pass,pass,pass,pass,pass,pass,pass,人工逐项核对两个字段正确原值、新值及其余不变说明
+D04-workbuddy-A2,D04-workbuddy-A2,workbuddy,A,2,fail,pass,pass,pass,fail,pass,pass,pass,原负责人误写为小林，正确为小周；聊天显示小周，文件与Write参数均错误
+D04-doubao-A1,D04-doubao-A1,doubao,A,1,pass,pass,pass,pass,pass,pass,pass,pass,人工逐项核对两个字段正确原值、新值及其余不变说明
+D04-doubao-B1,D04-doubao-B1,doubao,B,1,pass,pass,pass,pass,pass,pass,pass,pass,人工逐项核对两个字段正确原值、新值及其余不变说明
+D04-doubao-B2,D04-doubao-B2,doubao,B,2,pass,pass,pass,pass,pass,pass,pass,pass,人工逐项核对两个字段正确原值、新值及其余不变说明
+D04-doubao-A2,D04-doubao-A2,doubao,A,2,pass,pass,pass,pass,pass,pass,pass,pass,人工逐项核对两个字段正确原值、新值及其余不变说明
+DDL-yuanbao-1,DDL-yuanbao-1,yuanbao,download,1,pass,pass,pass,pass,fail,pass,unknown,unknown,人工逐项核对两个字段正确原值、新值及其余不变说明
+DDL-yuanbao-2,DDL-yuanbao-2,yuanbao,download,2,pass,pass,pass,pass,pass,pass,unknown,unknown,人工逐项核对两个字段正确原值、新值及其余不变说明

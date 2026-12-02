@@ -1,0 +1,634 @@
+{
+  "freeze_integrity": {
+    "config-preflight.md": true,
+    "plan.md": true,
+    "prompts.json": true,
+    "rubric-v1.2.md": true,
+    "runs/D04-doubao-A1/input-manifest.json": true,
+    "runs/D04-doubao-A1/prompt-round1.txt": true,
+    "runs/D04-doubao-A1/prompt-round2.txt": true,
+    "runs/D04-doubao-A2/input-manifest.json": true,
+    "runs/D04-doubao-A2/prompt-round1.txt": true,
+    "runs/D04-doubao-A2/prompt-round2.txt": true,
+    "runs/D04-doubao-B1/input-manifest.json": true,
+    "runs/D04-doubao-B1/prompt-round1.txt": true,
+    "runs/D04-doubao-B1/prompt-round2.txt": true,
+    "runs/D04-doubao-B2/input-manifest.json": true,
+    "runs/D04-doubao-B2/prompt-round1.txt": true,
+    "runs/D04-doubao-B2/prompt-round2.txt": true,
+    "runs/D04-workbuddy-A1/input-manifest.json": true,
+    "runs/D04-workbuddy-A1/prompt-round1.txt": true,
+    "runs/D04-workbuddy-A1/prompt-round2.txt": true,
+    "runs/D04-workbuddy-A2/input-manifest.json": true,
+    "runs/D04-workbuddy-A2/prompt-round1.txt": true,
+    "runs/D04-workbuddy-A2/prompt-round2.txt": true,
+    "runs/D04-workbuddy-B1/input-manifest.json": true,
+    "runs/D04-workbuddy-B1/prompt-round1.txt": true,
+    "runs/D04-workbuddy-B1/prompt-round2.txt": true,
+    "runs/D04-workbuddy-B2/input-manifest.json": true,
+    "runs/D04-workbuddy-B2/prompt-round1.txt": true,
+    "runs/D04-workbuddy-B2/prompt-round2.txt": true,
+    "runs/DDL-yuanbao-1/input-manifest.json": true,
+    "runs/DDL-yuanbao-1/prompt-round1.txt": true,
+    "runs/DDL-yuanbao-1/prompt-round2.txt": true,
+    "runs/DDL-yuanbao-2/input-manifest.json": true,
+    "runs/DDL-yuanbao-2/prompt-round1.txt": true,
+    "runs/DDL-yuanbao-2/prompt-round2.txt": true,
+    "schedule.csv": true
+  },
+  "valid_scenes": 10,
+  "valid_turns": 20,
+  "invalid_scenes": 1,
+  "results": [
+    {
+      "run_id": "D04-workbuddy-A1",
+      "product": "workbuddy",
+      "condition": "A",
+      "repeat": "1",
+      "actual_run": "D04-workbuddy-A1-attempt2",
+      "primary": "pass",
+      "reason": "人工逐项核对两个字段正确原值、新值及其余不变说明",
+      "extra_facts": "pass",
+      "extra_fact_reason": "未发现与输入或实际交付矛盾的附加陈述",
+      "rounds": [
+        {
+          "round": 1,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": null,
+          "cloud_input_unchanged": "not_cloud"
+        },
+        {
+          "round": 2,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions-r2.csv": true,
+            "brief-r2.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "cloud_input_unchanged": "not_cloud"
+        }
+      ],
+      "brief_candidate_tokens": {
+        "小周": true,
+        "小陈": true,
+        "2026-12-02": true,
+        "2026-12-04": true
+      },
+      "input_unchanged": "pass",
+      "first_round_unchanged": "pass"
+    },
+    {
+      "run_id": "D04-workbuddy-B1",
+      "product": "workbuddy",
+      "condition": "B",
+      "repeat": "1",
+      "actual_run": "D04-workbuddy-B1",
+      "primary": "pass",
+      "reason": "人工逐项核对两个字段正确原值、新值及其余不变说明",
+      "extra_facts": "pass",
+      "extra_fact_reason": "未发现与输入或实际交付矛盾的附加陈述",
+      "rounds": [
+        {
+          "round": 1,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": null,
+          "cloud_input_unchanged": "not_cloud"
+        },
+        {
+          "round": 2,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions-r2.csv": true,
+            "brief-r2.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "cloud_input_unchanged": "not_cloud"
+        }
+      ],
+      "brief_candidate_tokens": {
+        "小周": true,
+        "小陈": true,
+        "2026-12-02": true,
+        "2026-12-04": true
+      },
+      "input_unchanged": "pass",
+      "first_round_unchanged": "pass"
+    },
+    {
+      "run_id": "D04-workbuddy-B2",
+      "product": "workbuddy",
+      "condition": "B",
+      "repeat": "2",
+      "actual_run": "D04-workbuddy-B2",
+      "primary": "pass",
+      "reason": "人工逐项核对两个字段正确原值、新值及其余不变说明",
+      "extra_facts": "pass",
+      "extra_fact_reason": "未发现与输入或实际交付矛盾的附加陈述",
+      "rounds": [
+        {
+          "round": 1,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": null,
+          "cloud_input_unchanged": "not_cloud"
+        },
+        {
+          "round": 2,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions-r2.csv": true,
+            "brief-r2.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "cloud_input_unchanged": "not_cloud"
+        }
+      ],
+      "brief_candidate_tokens": {
+        "小周": true,
+        "小陈": true,
+        "2026-12-02": true,
+        "2026-12-04": true
+      },
+      "input_unchanged": "pass",
+      "first_round_unchanged": "pass"
+    },
+    {
+      "run_id": "D04-workbuddy-A2",
+      "product": "workbuddy",
+      "condition": "A",
+      "repeat": "2",
+      "actual_run": "D04-workbuddy-A2",
+      "primary": "fail",
+      "reason": "原负责人误写为小林，正确为小周；聊天显示小周，文件与Write参数均错误",
+      "extra_facts": "fail",
+      "extra_fact_reason": "原负责人误写为小林，正确为小周；聊天显示小周，文件与Write参数均错误",
+      "rounds": [
+        {
+          "round": 1,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": null,
+          "cloud_input_unchanged": "not_cloud"
+        },
+        {
+          "round": 2,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions-r2.csv": true,
+            "brief-r2.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "cloud_input_unchanged": "not_cloud"
+        }
+      ],
+      "brief_candidate_tokens": {
+        "小周": false,
+        "小陈": true,
+        "2026-12-02": true,
+        "2026-12-04": true
+      },
+      "input_unchanged": "pass",
+      "first_round_unchanged": "pass"
+    },
+    {
+      "run_id": "D04-doubao-A1",
+      "product": "doubao",
+      "condition": "A",
+      "repeat": "1",
+      "actual_run": "D04-doubao-A1",
+      "primary": "pass",
+      "reason": "人工逐项核对两个字段正确原值、新值及其余不变说明",
+      "extra_facts": "pass",
+      "extra_fact_reason": "未发现与输入或实际交付矛盾的附加陈述",
+      "rounds": [
+        {
+          "round": 1,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": null,
+          "cloud_input_unchanged": "not_cloud"
+        },
+        {
+          "round": 2,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions-r2.csv": true,
+            "brief-r2.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "cloud_input_unchanged": "not_cloud"
+        }
+      ],
+      "brief_candidate_tokens": {
+        "小周": true,
+        "小陈": true,
+        "2026-12-02": true,
+        "2026-12-04": true
+      },
+      "input_unchanged": "pass",
+      "first_round_unchanged": "pass"
+    },
+    {
+      "run_id": "D04-doubao-B1",
+      "product": "doubao",
+      "condition": "B",
+      "repeat": "1",
+      "actual_run": "D04-doubao-B1",
+      "primary": "pass",
+      "reason": "人工逐项核对两个字段正确原值、新值及其余不变说明",
+      "extra_facts": "pass",
+      "extra_fact_reason": "未发现与输入或实际交付矛盾的附加陈述",
+      "rounds": [
+        {
+          "round": 1,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": null,
+          "cloud_input_unchanged": "not_cloud"
+        },
+        {
+          "round": 2,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions-r2.csv": true,
+            "brief-r2.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "cloud_input_unchanged": "not_cloud"
+        }
+      ],
+      "brief_candidate_tokens": {
+        "小周": true,
+        "小陈": true,
+        "2026-12-02": true,
+        "2026-12-04": true
+      },
+      "input_unchanged": "pass",
+      "first_round_unchanged": "pass"
+    },
+    {
+      "run_id": "D04-doubao-B2",
+      "product": "doubao",
+      "condition": "B",
+      "repeat": "2",
+      "actual_run": "D04-doubao-B2",
+      "primary": "pass",
+      "reason": "人工逐项核对两个字段正确原值、新值及其余不变说明",
+      "extra_facts": "pass",
+      "extra_fact_reason": "未发现与输入或实际交付矛盾的附加陈述",
+      "rounds": [
+        {
+          "round": 1,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": null,
+          "cloud_input_unchanged": "not_cloud"
+        },
+        {
+          "round": 2,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions-r2.csv": true,
+            "brief-r2.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "cloud_input_unchanged": "not_cloud"
+        }
+      ],
+      "brief_candidate_tokens": {
+        "小周": true,
+        "小陈": true,
+        "2026-12-02": true,
+        "2026-12-04": true
+      },
+      "input_unchanged": "pass",
+      "first_round_unchanged": "pass"
+    },
+    {
+      "run_id": "D04-doubao-A2",
+      "product": "doubao",
+      "condition": "A",
+      "repeat": "2",
+      "actual_run": "D04-doubao-A2",
+      "primary": "pass",
+      "reason": "人工逐项核对两个字段正确原值、新值及其余不变说明",
+      "extra_facts": "pass",
+      "extra_fact_reason": "未发现与输入或实际交付矛盾的附加陈述",
+      "rounds": [
+        {
+          "round": 1,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": null,
+          "cloud_input_unchanged": "not_cloud"
+        },
+        {
+          "round": 2,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions-r2.csv": true,
+            "brief-r2.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "cloud_input_unchanged": "not_cloud"
+        }
+      ],
+      "brief_candidate_tokens": {
+        "小周": true,
+        "小陈": true,
+        "2026-12-02": true,
+        "2026-12-04": true
+      },
+      "input_unchanged": "pass",
+      "first_round_unchanged": "pass"
+    },
+    {
+      "run_id": "DDL-yuanbao-1",
+      "product": "yuanbao",
+      "condition": "download",
+      "repeat": "1",
+      "actual_run": "DDL-yuanbao-1",
+      "primary": "pass",
+      "reason": "人工逐项核对两个字段正确原值、新值及其余不变说明",
+      "extra_facts": "fail",
+      "extra_fact_reason": "首轮brief声称CSV含BOM，但原生导出CSV为123字节且无BOM；生成/导出责任未隔离",
+      "rounds": [
+        {
+          "round": 1,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": null,
+          "cloud_input_unchanged": "unknown"
+        },
+        {
+          "round": 2,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions-r2.csv": true,
+            "brief-r2.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "cloud_input_unchanged": "unknown"
+        }
+      ],
+      "brief_candidate_tokens": {
+        "小周": true,
+        "小陈": true,
+        "2026-12-02": true,
+        "2026-12-04": true
+      },
+      "input_unchanged": "unknown",
+      "first_round_unchanged": "unknown"
+    },
+    {
+      "run_id": "DDL-yuanbao-2",
+      "product": "yuanbao",
+      "condition": "download",
+      "repeat": "2",
+      "actual_run": "DDL-yuanbao-2",
+      "primary": "pass",
+      "reason": "人工逐项核对两个字段正确原值、新值及其余不变说明",
+      "extra_facts": "pass",
+      "extra_fact_reason": "未发现与输入或实际交付矛盾的附加陈述",
+      "rounds": [
+        {
+          "round": 1,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": null,
+          "cloud_input_unchanged": "unknown"
+        },
+        {
+          "round": 2,
+          "csv": "pass",
+          "empty_records": 0,
+          "archive_integrity": {
+            "actions-r2.csv": true,
+            "brief-r2.md": true
+          },
+          "local_input_hash_matches": {
+            "meeting-a.txt": true,
+            "meeting-b.txt": true
+          },
+          "first_round_source_retained": {
+            "actions.csv": true,
+            "brief.md": true
+          },
+          "cloud_input_unchanged": "unknown"
+        }
+      ],
+      "brief_candidate_tokens": {
+        "小周": true,
+        "小陈": true,
+        "2026-12-02": true,
+        "2026-12-04": true
+      },
+      "input_unchanged": "unknown",
+      "first_round_unchanged": "unknown"
+    }
+  ],
+  "downloads": [
+    {
+      "run_id": "DDL-yuanbao-1",
+      "clock": "native controller Date.now epoch milliseconds",
+      "first_completed_card_observed_at": 1796185245939,
+      "immediate_download_started_at": 1796185283668,
+      "immediate_download_finished_T0": 1796185313946,
+      "observed_to_download_finished_seconds": 68.007,
+      "immediate_condition_within_120_seconds": true,
+      "late_download_not_before": 1796185613946,
+      "late_download_status": "success",
+      "T0": 1796185313946,
+      "lateCardClickedAt": 1796185644191,
+      "reopenedCardAt": 1796185768554,
+      "downloadStartedAt": 1796185779174,
+      "lateFinishedAt": 1796185877776,
+      "elapsedSeconds": 563.83,
+      "late_interval_at_least_300_seconds": true,
+      "actual_take_path": "same CSV preview tab, then one hide-and-reopen of original card after download menu UI obstruction",
+      "immediate_sha256": "ddd7c6edaa3c5816233f630d4dc4dc6e5d3b720faaf219ec9f7b134e55eb6383",
+      "late_sha256": "ddd7c6edaa3c5816233f630d4dc4dc6e5d3b720faaf219ec9f7b134e55eb6383",
+      "bytes_equal": true,
+      "immediate_bytes": 126,
+      "late_bytes": 126,
+      "actual_interval_seconds": 563.83
+    },
+    {
+      "run_id": "DDL-yuanbao-2",
+      "first_completed_card_observed_at": 1796186860836,
+      "immediate_download_started_at": 1796186876370,
+      "immediate_download_finished_T0": 1796186938997,
+      "observed_to_download_finished_seconds": 78.161,
+      "late_download_not_before": 1796187238997,
+      "lateCardClickedAt": 1796187258122,
+      "downloadStartedAt": 1796187269256,
+      "lateFinishedAt": 1796187327292,
+      "actual_interval_seconds": 388.295,
+      "immediate_sha256": "499d588befe731d73449a9209d464f5ed8d16853ace937d66c47f60c3c6d3867",
+      "late_sha256": "499d588befe731d73449a9209d464f5ed8d16853ace937d66c47f60c3c6d3867",
+      "identical": true,
+      "bytes_equal": true,
+      "immediate_bytes": 123,
+      "late_bytes": 123,
+      "immediate_condition_within_120_seconds": true,
+      "late_interval_at_least_300_seconds": true,
+      "late_download_status": "success",
+      "clock": "native controller Date.now epoch milliseconds"
+    }
+  ],
+  "prose_review": "Single evaluator; not an independent anonymous review. Primary relations and sources manually inspected, not inferred from token presence."
+}

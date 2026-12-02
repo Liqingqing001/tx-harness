@@ -1,0 +1,21 @@
+{
+  "first_completed_card_observed_at": 1796186860836,
+  "immediate_download_started_at": 1796186876370,
+  "immediate_download_finished_T0": 1796186938997,
+  "observed_to_download_finished_seconds": 78.161,
+  "late_download_not_before": 1796187238997,
+  "lateCardClickedAt": 1796187258122,
+  "downloadStartedAt": 1796187269256,
+  "lateFinishedAt": 1796187327292,
+  "actual_interval_seconds": 388.295,
+  "immediate_sha256": "499d588befe731d73449a9209d464f5ed8d16853ace937d66c47f60c3c6d3867",
+  "late_sha256": "499d588befe731d73449a9209d464f5ed8d16853ace937d66c47f60c3c6d3867",
+  "identical": true,
+  "bytes_equal": true,
+  "immediate_bytes": 123,
+  "late_bytes": 123,
+  "immediate_condition_within_120_seconds": true,
+  "late_interval_at_least_300_seconds": true,
+  "late_download_status": "success",
+  "clock": "native controller Date.now epoch milliseconds"
+}

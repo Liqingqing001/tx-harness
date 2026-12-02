@@ -1,0 +1,14 @@
+[
+  {
+    "logical_run": "D04-workbuddy-A1",
+    "invalid_attempt": "D04-workbuddy-A1",
+    "reason": "controller typed continuation into CSV preview cell",
+    "input_sha256": {
+      "meeting-a.txt": "d12cca6b8f08c19101eea41aa4c562457c590f85a8aa9ac6273a2e62af8c16c7",
+      "meeting-b.txt": "7670bee5b3cb6fe0df60bc5192731000d1da35b318a739f81c6c008f56ca090b"
+    },
+    "prompt_change": "Only attempt ID and corresponding isolated paths changed; task and condition unchanged",
+    "valid_attempt": "D04-workbuddy-A1-attempt2",
+    "replacement_status": "两轮完成并归档；保留原失效现场，不计产品失败"
+  }
+]

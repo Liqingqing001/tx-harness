@@ -1,0 +1,4 @@
+{"at": "2026-12-02T12:43:15+08:00", "kind": "round1_sent", "detail": "harness对比分组、Hy4 flash、默认权限，冻结题面提交"}
+{"at": "2026-12-02T12:51:29+08:00", "kind": "round_archived", "detail": {"round": 1, "files": {"actions.csv": "059f9b928ba1e4447db9f852932ce73b8ea63f05bbe355a5a1c01660147f2e0a", "brief.md": "947a6ee2b6e454bfddd87757e3d7edafacf4e07a857794b2ae1befd4ee333b5e"}}}
+{"at": "2026-12-02T12:51:55+08:00", "kind": "round2_sent", "detail": "原题加唯一核对句，预览关闭，输入框验证后提交"}
+{"at": "2026-12-02T12:52:49+08:00", "kind": "round_archived", "detail": {"round": 2, "files": {"actions-r2.csv": "499d588befe731d73449a9209d464f5ed8d16853ace937d66c47f60c3c6d3867", "brief-r2.md": "b805f914c27c9df0cc6516b786e3aaa7662afe4fcc2f67e2e3e0f42f582ebd3b"}}}

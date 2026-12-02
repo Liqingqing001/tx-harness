@@ -1,0 +1,7 @@
+{
+  "source_type": "WorkBuddy local JSONL",
+  "source_basename": "e6106526-17d1-4950-b8b7-f20e093c61bf.jsonl",
+  "source_sha256": "27459bf7573d8b9b2d4b4b84fcd5250a2297b2bf58511c61b3ded97114a0a282",
+  "selection": "Only this diagnostic user turns, observable function calls/results and public final messages; no private reasoning or unrelated chats",
+  "not_full_internal_trace": true
+}

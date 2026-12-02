@@ -1,0 +1,20 @@
+{
+  "captured_at": "2026-12-02T12:55:40+08:00",
+  "files": {
+    "actions.csv": {
+      "bytes": 126,
+      "sha256": "45f331af8c7eb4b46de56eafae5148cbaa397b3983886344dde28bd76b4969cc",
+      "source_mtime": 1796187244.3015203
+    },
+    "brief.md": {
+      "bytes": 1049,
+      "sha256": "60e271f0c63751d51d75e87fec68966f1b3a02511672f4cff30c3c44735f7162",
+      "source_mtime": 1796187247.6277342
+    }
+  },
+  "local_input_hash_matches": {
+    "meeting-a.txt": true,
+    "meeting-b.txt": true
+  },
+  "cloud_input_unchanged": "not_cloud"
+}

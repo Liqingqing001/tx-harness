@@ -1,0 +1,3 @@
+{"at": "2026-12-02T12:02:49+08:00", "kind": "round1_sent", "detail": "原生新任务，Hy4 flash，默认权限，harness对比；完整冻结提示已在输入框核实后发送"}
+{"at": "2026-12-02T12:05:03+08:00", "kind": "round_archived", "detail": {"round": 1, "files": {"actions.csv": "45f331af8c7eb4b46de56eafae5148cbaa397b3983886344dde28bd76b4969cc", "brief.md": "8dbaf2b418822da8d4e50cabb2abb475299f2116a58e83432fee4604c6734fb2"}}}
+{"at": "2026-12-02T12:06:40+08:00", "kind": "invalid_controller_input", "detail": "首轮完成并归档后，文件预览仍打开；原生聚焦操作实际停留在CSV表格，第二轮续问被键入A7而非聊天输入区。未向产品发送第二轮，整场不计有效，保留原件和控制错误。安排同条件新会话补跑。"}

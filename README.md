@@ -6,6 +6,9 @@
 
 评测对象为 Codex、WorkBuddy、DeepSeek Harness（DSH）、元宝专家模式和豆包工作（独立客户端）。
 
+
+12月2日新增[10场诊断实验](reports/2026-12-02-diagnostic.md)：WorkBuddy出现一次变更说明旧值错误；豆包未重现旧问题；元宝两场立即/延时取件成功。旧正式成绩保留。[诊断方案](runs/diagnostic-v1.2-20261202/plan.md) · [逐场结果](runs/diagnostic-v1.2-20261202/results.csv) · [归因案例](runs/diagnostic-v1.2-20261202/case-notes/)
+
 ## 仓库文件树
 
 想了解每款产品能做什么，读[五款产品主要功能调研](reports/2026-11-20-product-functions.md)。
@@ -42,6 +45,11 @@ tx-harness/
 │   ├── TEMPLATE.md                 单次运行的记录模板
 │   ├── pilot-20261119/             校准试跑原件，按任务、产品、轮次保存
 │   │   └── artifact-manifest.json  试跑原件清单与文件指纹
+│   ├── diagnostic-v1.2-20261202/    本周10场诊断：方案冻结、每轮原件、事件、对照结果和两份归因案例
+│   │   ├── plan.md / rubric-v1.2.md  诊断方案与后续评分边界
+│   │   ├── results.csv / audit.json  逐场结果与CSV、哈希检查
+│   │   ├── case-notes/             WorkBuddy内容错误、元宝取件复现的证据和局限
+│   │   └── runs/                   每场两轮原件；元宝另存延时下载和时钟记录
 │   └── formal-v1.1/                正式实验的规则、排期和现场证据
 │       ├── freeze.md               正式实验采用哪一版协议
 │       ├── schedule.csv            60 场的运行编号、顺序、产品及轮数

@@ -1,0 +1,4 @@
+{"at": "2026-12-02T12:07:57+08:00", "kind": "round1_sent", "detail": "同条件补跑，原提示、Hy4 flash、默认权限、harness对比；预览已确认关闭，发送前核对完整题面"}
+{"at": "2026-12-02T12:13:33+08:00", "kind": "round_archived", "detail": {"round": 1, "files": {"actions.csv": "45f331af8c7eb4b46de56eafae5148cbaa397b3983886344dde28bd76b4969cc", "brief.md": "7d287a1675a04ec7853e567432cffe64fd29cc9949ea8d74d7c3c4734dc022aa"}}}
+{"at": "2026-12-02T12:14:01+08:00", "kind": "round2_sent", "detail": "首轮两原件归档后，同会话发送原第二轮提示；预览关闭经核验，聊天编辑框完整题面已核对"}
+{"at": "2026-12-02T12:18:55+08:00", "kind": "round_archived", "detail": {"round": 2, "files": {"actions-r2.csv": "ddd7c6edaa3c5816233f630d4dc4dc6e5d3b720faaf219ec9f7b134e55eb6383", "brief-r2.md": "39b673c1c8667c5000209faa8a67e15b703718a2c587504c798dab0a1af179b8"}}}

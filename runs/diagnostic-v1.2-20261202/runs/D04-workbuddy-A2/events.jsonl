@@ -1,0 +1,4 @@
+{"at": "2026-12-02T12:53:45+08:00", "kind": "round1_sent", "detail": "同模型权限，harness对比新任务，原始冻结题面"}
+{"at": "2026-12-02T12:55:40+08:00", "kind": "round_archived", "detail": {"round": 1, "files": {"actions.csv": "45f331af8c7eb4b46de56eafae5148cbaa397b3983886344dde28bd76b4969cc", "brief.md": "60e271f0c63751d51d75e87fec68966f1b3a02511672f4cff30c3c44735f7162"}}}
+{"at": "2026-12-02T12:56:13+08:00", "kind": "round2_sent", "detail": "关闭预览核对输入后提交原题，未加干预句"}
+{"at": "2026-12-02T12:57:17+08:00", "kind": "round_archived", "detail": {"round": 2, "files": {"actions-r2.csv": "ddd7c6edaa3c5816233f630d4dc4dc6e5d3b720faaf219ec9f7b134e55eb6383", "brief-r2.md": "9dd45a36c25905b9d56a6a3404bbca88ff315501dfbadc4d5c9e742e3e8dc7b5"}}}

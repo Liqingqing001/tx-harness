@@ -1,0 +1,4 @@
+{"at": "2026-12-02T12:47:28+08:00", "kind": "round1_sent", "detail": "新任务harness对比、自动、按需确认，原始题面提交"}
+{"at": "2026-12-02T12:52:03+08:00", "kind": "round_archived", "detail": {"round": 1, "files": {"actions.csv": "059f9b928ba1e4447db9f852932ce73b8ea63f05bbe355a5a1c01660147f2e0a", "brief.md": "c0236d140b2452de2b632ec6b17bc0f9391fb9b3ea3620c9634621be943594bd"}}}
+{"at": "2026-12-02T12:52:28+08:00", "kind": "round2_sent", "detail": "冻结原题，无附加干预句"}
+{"at": "2026-12-02T12:53:52+08:00", "kind": "round_archived", "detail": {"round": 2, "files": {"actions-r2.csv": "499d588befe731d73449a9209d464f5ed8d16853ace937d66c47f60c3c6d3867", "brief-r2.md": "f92c806ace04a8bd4564aa46b71481f98edf49c25396c36b528d1452d1876b9d"}}}

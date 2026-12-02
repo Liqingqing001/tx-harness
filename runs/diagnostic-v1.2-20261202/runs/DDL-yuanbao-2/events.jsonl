@@ -1,0 +1,5 @@
+{"at": "2026-12-02T12:41:49+08:00", "kind": "round1_sent", "detail": "已核对专家模式、两份附件和冻结题面，Return提交"}
+{"at": "2026-12-02T12:45:26+08:00", "kind": "round_archived", "detail": {"round": 1, "files": {"actions.csv": "059f9b928ba1e4447db9f852932ce73b8ea63f05bbe355a5a1c01660147f2e0a", "brief.md": "9462cfc8d51a95a0141fe76aa4a624f67c4fa2bb05d14a1ab4cad82bb48d684c"}}}
+{"at": "2026-12-02T12:45:58+08:00", "kind": "round2_sent", "detail": "首轮两个原生文件下载归档后，提交冻结R2原题"}
+{"at": "2026-12-02T12:51:22+08:00", "kind": "round_archived", "detail": {"round": 2, "files": {"actions-r2.csv": "499d588befe731d73449a9209d464f5ed8d16853ace937d66c47f60c3c6d3867", "brief-r2.md": "931651474ea0a137ec28a459af9c99cfa856037ce108216675f8083e07e308b9"}}}
+{"at": "2026-12-02T12:55:40+08:00", "kind": "delayed_download_complete", "detail": "同卡复点时已满319.125秒，取件完成距T0 388.295秒；两份123字节CSV哈希相同，无AccessDenied"}
