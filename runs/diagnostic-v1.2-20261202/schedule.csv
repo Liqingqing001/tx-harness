@@ -1,0 +1,11 @@
+run_id,product,condition,repeat
+D04-workbuddy-A1,workbuddy,A,1
+D04-workbuddy-B1,workbuddy,B,1
+D04-workbuddy-B2,workbuddy,B,2
+D04-workbuddy-A2,workbuddy,A,2
+D04-doubao-A1,doubao,A,1
+D04-doubao-B1,doubao,B,1
+D04-doubao-B2,doubao,B,2
+D04-doubao-A2,doubao,A,2
+DDL-yuanbao-1,yuanbao,download,1
+DDL-yuanbao-2,yuanbao,download,2
