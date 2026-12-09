@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "scenes": 60,
+  "turns": 90,
+  "items": 570,
+  "artifacts": 240,
+  "delivery_items": 90,
+  "errors": [],
+  "limits": [
+    "Checks presence, bijection, declared transformations and sealed hashes; does not independently validate historical observer claims or rescore products.",
+    "One private XML error original is represented by a declared redacted derivative; its original hash remains in the source map."
+  ]
+}

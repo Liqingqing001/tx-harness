@@ -1,0 +1,12 @@
+{
+  "input_comparison": {
+    "people.csv": true,
+    "stock.csv": true
+  },
+  "first_round_comparison": {},
+  "actual_input_scope": "uploaded-source-only; no cloud copy proof",
+  "old_file_scope": "local snapshot is not a fresh cloud reread",
+  "source_refs": [
+    "S0117"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "errors": [],
+  "items": 73,
+  "formal_fail": 7,
+  "formal_unknown": 26,
+  "fixed_success_samples": 20,
+  "diagnostic_conclusions": 20,
+  "blank_submission_rejected": true,
+  "zip_verified": true,
+  "identity_marker_scan_passed": true,
+  "independent_human_reviews_completed": 0,
+  "limits": "Lexical masking is not proof of full source anonymity; human independence is an attested real-person requirement, not something this script can establish."
+}

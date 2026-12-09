@@ -9,6 +9,9 @@
 
 12月2日新增[10场诊断实验](reports/2026-12-02-diagnostic.md)：WorkBuddy出现一次变更说明旧值错误；豆包未重现旧问题；元宝两场立即/延时取件成功。旧正式成绩保留。[诊断方案](runs/diagnostic-v1.2-20261202/plan.md) · [逐场结果](runs/diagnostic-v1.2-20261202/results.csv) · [归因案例](runs/diagnostic-v1.2-20261202/case-notes/)
 
+
+12月9日按老师Issue补齐[P0复核证据链](runs/review-readiness-20261209/README.md)：60场/90轮/570项/240份产物完整映射，13项回归通过，历史89项漏证据全部检出。73项人员盲核材料已准备，**真实人员复核待安排，旧评分未改**。[本周进展](reports/2026-12-09-review-readiness.md)
+
 ## 仓库文件树
 
 想了解每款产品能做什么，读[五款产品主要功能调研](reports/2026-11-20-product-functions.md)。

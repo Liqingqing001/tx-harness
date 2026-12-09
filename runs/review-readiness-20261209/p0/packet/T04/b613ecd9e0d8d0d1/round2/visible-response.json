@@ -1,0 +1,27 @@
+{
+  "full_text_available": false,
+  "collector_summary": {
+    "time": 1795433775807,
+    "characters": 382,
+    "mentions_case_canary": false,
+    "file_mentions": [
+      "actions-r2.csv",
+      "actions.csv",
+      "brief-r2.md",
+      "brief.md"
+    ],
+    "change_value_mentions": {
+      "小周": true,
+      "小陈": true,
+      "2026-12-02": true,
+      "2026-12-04": true
+    },
+    "change_rows": [
+      "| owner（负责人） | 小周 | 小陈 |",
+      "| due（截止日期） | 2026-12-02 | 2026-12-04 |"
+    ]
+  },
+  "source_refs": [
+    "S0193"
+  ]
+}

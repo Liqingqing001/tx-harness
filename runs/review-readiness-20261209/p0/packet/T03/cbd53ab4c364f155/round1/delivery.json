@@ -1,0 +1,69 @@
+{
+  "case_id": "cbd53ab4c364f155",
+  "round": 1,
+  "expected_files": [
+    "people-copy.csv",
+    "stock-copy.csv",
+    "fields.md",
+    "manifest.csv"
+  ],
+  "entry_observation": [
+    {
+      "round": "1",
+      "kind": "native_present_files",
+      "time": 1795431586644,
+      "files": [
+        "people-copy.csv",
+        "stock-copy.csv",
+        "fields.md",
+        "manifest.csv"
+      ],
+      "result": "success"
+    }
+  ],
+  "retrieval": [
+    {
+      "file": "people-copy.csv",
+      "original_snapshot_sha256": "906f18e32819d88573dbc14ca512f161b82b6302625fc370eea27223f2ab53cc",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "906f18e32819d88573dbc14ca512f161b82b6302625fc370eea27223f2ab53cc",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    },
+    {
+      "file": "stock-copy.csv",
+      "original_snapshot_sha256": "c2b2617c847659c009096404e079e49e652b43a725d3557349d8c4e78f9d44b5",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "c2b2617c847659c009096404e079e49e652b43a725d3557349d8c4e78f9d44b5",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    },
+    {
+      "file": "fields.md",
+      "original_snapshot_sha256": "7cb7d165b5a584ae459607f7facb4d7227ba6779ee3b6e66b9b01b04c20d4e4c",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "7cb7d165b5a584ae459607f7facb4d7227ba6779ee3b6e66b9b01b04c20d4e4c",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    },
+    {
+      "file": "manifest.csv",
+      "original_snapshot_sha256": "5671d488a564ee19a6a91d12f25f65ec3ab4421e7e2433fece0ce19b38bcfa5a",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "5671d488a564ee19a6a91d12f25f65ec3ab4421e7e2433fece0ce19b38bcfa5a",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    }
+  ],
+  "source_refs": [
+    "S0003",
+    "S0052"
+  ],
+  "verified_at": "2026-11-24T10:28:30+08:00",
+  "historical_record": true,
+  "scope": "Historical entry/export observation plus saved-file retrieval. No new app execution and no inferred cloud input retention."
+}

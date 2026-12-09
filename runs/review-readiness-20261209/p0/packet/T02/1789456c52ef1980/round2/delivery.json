@@ -1,0 +1,59 @@
+{
+  "case_id": "1789456c52ef1980",
+  "round": 2,
+  "expected_files": [
+    "summary-r2.csv",
+    "exceptions-r2.csv",
+    "report-r2.md"
+  ],
+  "entry_observation": [
+    {
+      "kind": "collector_native_card_export_observation",
+      "covered_files": [
+        "summary-r2.csv",
+        "exceptions-r2.csv",
+        "report-r2.md"
+      ],
+      "verified_at": "2026-11-24T10:28:30+08:00",
+      "strength": "collector observation, not server trace",
+      "limitations": "逐件观察依据为历史采集记录；独立导出确认仅覆盖下列文件"
+    }
+  ],
+  "retrieval": [
+    {
+      "file": "summary-r2.csv",
+      "original_snapshot_sha256": "d5cf6c62f359ff698b33ad62efbac8379290af30a8de3178f576f159f645edae",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "d5cf6c62f359ff698b33ad62efbac8379290af30a8de3178f576f159f645edae",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    },
+    {
+      "file": "exceptions-r2.csv",
+      "original_snapshot_sha256": "082082b974f0ef7355f421b8b3dafab40c67325289b0a768de2953269009e7eb",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "082082b974f0ef7355f421b8b3dafab40c67325289b0a768de2953269009e7eb",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    },
+    {
+      "file": "report-r2.md",
+      "original_snapshot_sha256": "bd3402a124c83f0bd8ac093552c237f1e826a4c2a34fb0e08da92259c4134e89",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "bd3402a124c83f0bd8ac093552c237f1e826a4c2a34fb0e08da92259c4134e89",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    }
+  ],
+  "source_refs": [
+    "S0003",
+    "S0071",
+    "S0072"
+  ],
+  "verified_at": "2026-11-24T10:28:30+08:00",
+  "historical_record": true,
+  "scope": "Historical entry/export observation plus saved-file retrieval. No new app execution and no inferred cloud input retention."
+}

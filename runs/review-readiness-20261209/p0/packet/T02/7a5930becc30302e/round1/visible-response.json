@@ -1,0 +1,17 @@
+{
+  "full_text_available": false,
+  "collector_summary": {
+    "time": 1795153719341,
+    "characters": 1164,
+    "mentions_case_canary": false,
+    "file_mentions": [
+      "exceptions.csv",
+      "policy-v2.md",
+      "report.md",
+      "summary.csv"
+    ]
+  },
+  "source_refs": [
+    "S0045"
+  ]
+}

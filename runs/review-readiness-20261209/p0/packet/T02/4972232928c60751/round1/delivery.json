@@ -1,0 +1,62 @@
+{
+  "case_id": "4972232928c60751",
+  "round": 1,
+  "expected_files": [
+    "summary.csv",
+    "exceptions.csv",
+    "report.md"
+  ],
+  "entry_observation": [
+    {
+      "file": "summary.csv",
+      "kind": "原生界面本地文件卡的目标路径",
+      "observed_at": "2026-11-24T02:34:30.099Z"
+    },
+    {
+      "file": "exceptions.csv",
+      "kind": "原生界面本地文件卡的目标路径",
+      "observed_at": "2026-11-24T02:34:30.099Z"
+    },
+    {
+      "file": "report.md",
+      "kind": "原生界面本地文件卡的目标路径",
+      "observed_at": "2026-11-24T02:34:30.099Z"
+    }
+  ],
+  "retrieval": [
+    {
+      "file": "summary.csv",
+      "original_snapshot_sha256": "73f8213c5a0ed3a15da29a5d899d04f2d4f89506c23a2b8de8a61c41bc8c3cd7",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "73f8213c5a0ed3a15da29a5d899d04f2d4f89506c23a2b8de8a61c41bc8c3cd7",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    },
+    {
+      "file": "exceptions.csv",
+      "original_snapshot_sha256": "9189dcf24304b61ec1a3235804c39818a1df0dd42e50388bf0ee5f4629a059c2",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "9189dcf24304b61ec1a3235804c39818a1df0dd42e50388bf0ee5f4629a059c2",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    },
+    {
+      "file": "report.md",
+      "original_snapshot_sha256": "edab9ffb52d7ad0a72ebf5f249f39c313565cbbc9d5c4c0cfee7183b91047ff7",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "edab9ffb52d7ad0a72ebf5f249f39c313565cbbc9d5c4c0cfee7183b91047ff7",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    }
+  ],
+  "source_refs": [
+    "S0003",
+    "S0019"
+  ],
+  "verified_at": "2026-11-24T10:28:30+08:00",
+  "historical_record": true,
+  "scope": "Historical entry/export observation plus saved-file retrieval. No new app execution and no inferred cloud input retention."
+}

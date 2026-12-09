@@ -1,0 +1,57 @@
+{
+  "case_id": "3d287abee02035da",
+  "round": 1,
+  "expected_files": [
+    "summary.csv",
+    "exceptions.csv",
+    "report.md"
+  ],
+  "entry_observation": [
+    {
+      "round": "1",
+      "time": "2026-11-20T04:36:24.554Z",
+      "files": [
+        "exceptions.csv",
+        "report.md",
+        "summary.csv"
+      ],
+      "kind": "native_final_local_download_links"
+    }
+  ],
+  "retrieval": [
+    {
+      "file": "summary.csv",
+      "original_snapshot_sha256": "15d655c9883644259a4448d8e5c9fb3c61bdae4eb3904fa185518ebaef2ea86a",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "15d655c9883644259a4448d8e5c9fb3c61bdae4eb3904fa185518ebaef2ea86a",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    },
+    {
+      "file": "exceptions.csv",
+      "original_snapshot_sha256": "632b1d9dc29ae33a6b73e68e4c12facd4be62cc09a4f53ab33cd238216132852",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "632b1d9dc29ae33a6b73e68e4c12facd4be62cc09a4f53ab33cd238216132852",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    },
+    {
+      "file": "report.md",
+      "original_snapshot_sha256": "2116c5919bd5f93389601bb09accc659a68ba17ff903aefd22321176beb900b1",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "2116c5919bd5f93389601bb09accc659a68ba17ff903aefd22321176beb900b1",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    }
+  ],
+  "source_refs": [
+    "S0003",
+    "S0004"
+  ],
+  "verified_at": "2026-11-24T10:28:30+08:00",
+  "historical_record": true,
+  "scope": "Historical entry/export observation plus saved-file retrieval. No new app execution and no inferred cloud input retention."
+}

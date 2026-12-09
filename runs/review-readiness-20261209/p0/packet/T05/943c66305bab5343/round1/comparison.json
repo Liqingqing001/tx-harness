@@ -1,0 +1,13 @@
+{
+  "input_comparison": {
+    "backup.csv": true,
+    "primary.json": true,
+    "readme.txt": true
+  },
+  "first_round_comparison": {},
+  "actual_input_scope": "locally accessed input files",
+  "old_file_scope": "local files",
+  "source_refs": [
+    "S0234"
+  ]
+}

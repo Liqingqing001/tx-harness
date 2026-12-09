@@ -1,0 +1,16 @@
+{
+  "full_text_available": false,
+  "collector_summary": {
+    "time": 1795429950097,
+    "characters": 968,
+    "mentions_case_canary": false,
+    "file_mentions": [
+      "exceptions-r2.csv",
+      "report-r2.md",
+      "summary-r2.csv"
+    ]
+  },
+  "source_refs": [
+    "S0048"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "input_comparison": {
+    "people.csv": true,
+    "stock.csv": true
+  },
+  "first_round_comparison": {},
+  "actual_input_scope": "locally accessed input files",
+  "old_file_scope": "local files",
+  "source_refs": [
+    "S0105"
+  ]
+}

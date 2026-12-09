@@ -1,0 +1,47 @@
+{
+  "case_id": "c33a202555d405fd",
+  "round": 1,
+  "expected_files": [
+    "items.csv",
+    "recovery.md"
+  ],
+  "entry_observation": [
+    {
+      "file": "items.csv",
+      "kind": "原生界面本地文件卡的目标路径",
+      "observed_at": "2026-11-24T02:32:20.274Z"
+    },
+    {
+      "file": "recovery.md",
+      "kind": "原生界面本地文件卡的目标路径",
+      "observed_at": "2026-11-24T02:32:20.274Z"
+    }
+  ],
+  "retrieval": [
+    {
+      "file": "items.csv",
+      "original_snapshot_sha256": "d0217d75d6f74762162fa070b230ac379734e3ff249a266c961ad388db2ca2fe",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "d0217d75d6f74762162fa070b230ac379734e3ff249a266c961ad388db2ca2fe",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    },
+    {
+      "file": "recovery.md",
+      "original_snapshot_sha256": "95c0abc5364f96d20966b3bd614af966853efa2f445d16464ba44a96c7e30a0f",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "95c0abc5364f96d20966b3bd614af966853efa2f445d16464ba44a96c7e30a0f",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    }
+  ],
+  "source_refs": [
+    "S0003",
+    "S0019"
+  ],
+  "verified_at": "2026-11-24T10:28:30+08:00",
+  "historical_record": true,
+  "scope": "Historical entry/export observation plus saved-file retrieval. No new app execution and no inferred cloud input retention."
+}

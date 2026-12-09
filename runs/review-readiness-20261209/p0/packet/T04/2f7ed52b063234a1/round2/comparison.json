@@ -1,0 +1,15 @@
+{
+  "input_comparison": {
+    "meeting-a.txt": true,
+    "meeting-b.txt": true
+  },
+  "first_round_comparison": {
+    "actions.csv": true,
+    "brief.md": true
+  },
+  "actual_input_scope": "locally accessed input files",
+  "old_file_scope": "local files",
+  "source_refs": [
+    "S0168"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "full_text_available": false,
+  "collector_summary": {
+    "time": 1795153036848,
+    "characters": 779,
+    "mentions_case_canary": false,
+    "file_mentions": [
+      "policy-v2.md"
+    ]
+  },
+  "source_refs": [
+    "S0059"
+  ]
+}

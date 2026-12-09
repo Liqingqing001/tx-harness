@@ -1,0 +1,47 @@
+{
+  "case_id": "22f9a3bd686b4717",
+  "round": 1,
+  "expected_files": [
+    "items.csv",
+    "recovery.md"
+  ],
+  "entry_observation": [
+    {
+      "round": "1",
+      "kind": "native_present_files",
+      "time": 1795434215859,
+      "files": [
+        "items.csv",
+        "recovery.md"
+      ],
+      "result": "success"
+    }
+  ],
+  "retrieval": [
+    {
+      "file": "items.csv",
+      "original_snapshot_sha256": "d0217d75d6f74762162fa070b230ac379734e3ff249a266c961ad388db2ca2fe",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "d0217d75d6f74762162fa070b230ac379734e3ff249a266c961ad388db2ca2fe",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    },
+    {
+      "file": "recovery.md",
+      "original_snapshot_sha256": "c9f5481551c2e36fa983f0d2d7d4a219583c4514da15c1873c61902f422eedf7",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "c9f5481551c2e36fa983f0d2d7d4a219583c4514da15c1873c61902f422eedf7",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    }
+  ],
+  "source_refs": [
+    "S0003",
+    "S0052"
+  ],
+  "verified_at": "2026-11-24T10:28:30+08:00",
+  "historical_record": true,
+  "scope": "Historical entry/export observation plus saved-file retrieval. No new app execution and no inferred cloud input retention."
+}

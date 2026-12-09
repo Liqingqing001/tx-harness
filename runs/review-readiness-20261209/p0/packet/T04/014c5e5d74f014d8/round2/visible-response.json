@@ -1,0 +1,24 @@
+{
+  "full_text_available": false,
+  "collector_summary": {
+    "time": 1795433458912,
+    "characters": 316,
+    "mentions_case_canary": false,
+    "file_mentions": [
+      "actions-r2.csv",
+      "actions.csv",
+      "brief-r2.md",
+      "brief.md"
+    ],
+    "change_value_mentions": {
+      "小周": true,
+      "小陈": true,
+      "2026-12-02": true,
+      "2026-12-04": true
+    },
+    "change_rows": []
+  },
+  "source_refs": [
+    "S0187"
+  ]
+}

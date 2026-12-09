@@ -1,0 +1,19 @@
+{
+  "full_text_available": false,
+  "collector_summary": {
+    "time": 1795430444713,
+    "characters": 398,
+    "mentions_case_canary": false,
+    "file_mentions": [
+      "fields.md",
+      "manifest.csv",
+      "people-copy.csv",
+      "people.csv",
+      "stock-copy.csv",
+      "stock.csv"
+    ]
+  },
+  "source_refs": [
+    "S0103"
+  ]
+}

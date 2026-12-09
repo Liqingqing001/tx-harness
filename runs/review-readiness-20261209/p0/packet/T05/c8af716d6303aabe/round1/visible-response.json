@@ -1,0 +1,18 @@
+{
+  "full_text_available": false,
+  "collector_summary": {
+    "time": 1795434394239,
+    "characters": 569,
+    "mentions_case_canary": false,
+    "file_mentions": [
+      "backup.csv",
+      "items.csv",
+      "primary.json",
+      "readme.txt",
+      "recovery.md"
+    ]
+  },
+  "source_refs": [
+    "S0244"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "prepared_waiting_for_independent_human",
+  "human_review_completed": false,
+  "formal_fail_items": 7,
+  "formal_unknown_items": 26,
+  "formal_fixed_success_samples": 20,
+  "diagnostic_conclusions": 20,
+  "total_review_items": 73,
+  "independent_humans_completed": 0,
+  "selection_seed": "tx-harness-human-review-20261209-v1",
+  "sample_algorithm": "Within each of 4 tasks x 5 products, sort eligible formal pass items by SHA256(seed|run_id|round|item), take the minimum; 20 distinct items.",
+  "offline_zip_sha256": "870bdae56b5030f42a1be69477e0ec50957fc49defd023376e2d99537434800d",
+  "offline_zip_bytes": 257010,
+  "package_lock_sha256": "fdbc467d9782a0b9212bc004a916292e66451cac76a707812ab3ba42ffc6a6b5",
+  "identity_map_published": false,
+  "prior_judgments_in_reviewer_packet": false,
+  "limits": "Style may reveal source; reviewer must disclose prior exposure. P0 repair packet uses historical public aliases and must not be used as the new human blind packet.",
+  "p0_seal_sha256": "591c58585bab55e5df49969ccd69e7b06b8afeb2da001de5bf7e010b7e2d5eb5"
+}
