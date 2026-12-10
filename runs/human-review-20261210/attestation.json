@@ -1,0 +1,9 @@
+{
+  "reviewer_code": "01",
+  "human_reviewer": true,
+  "not_involved_in_implementation": true,
+  "judgments_personally_checked": true,
+  "prior_results_or_identity_seen": false,
+  "prior_exposure_description": "未提前看过旧评分或知道产品身份（按收到声明登记）",
+  "ai_assistance_disclosure": "有，分析需求"
+}

@@ -1,0 +1,58 @@
+{
+  "case_id": "H7878cdc574de",
+  "round": 1,
+  "expected_files": [
+    "actions.csv",
+    "brief.md"
+  ],
+  "entry_observation": [
+    {
+      "kind": "collector_native_card_export_observation",
+      "covered_files": [
+        "actions.csv",
+        "brief.md"
+      ],
+      "verified_at": "2026-11-24T10:28:30+08:00",
+      "strength": "collector observation, not server trace",
+      "limitations": "逐件观察依据为历史采集记录；独立导出确认仅覆盖下列文件"
+    },
+    {
+      "file": "actions.csv",
+      "time": "2026-11-23T11:54:17.333Z",
+      "kind": "collector_native_export_acknowledgement"
+    },
+    {
+      "file": "brief.md",
+      "time": "2026-11-23T11:54:29.039Z",
+      "kind": "collector_native_export_acknowledgement"
+    }
+  ],
+  "retrieval": [
+    {
+      "file": "actions.csv",
+      "original_snapshot_sha256": "7ff2344775aa245ba00eb3864423e9d25c53abf959295e7eea7a20adcc4a2de3",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "7ff2344775aa245ba00eb3864423e9d25c53abf959295e7eea7a20adcc4a2de3",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    },
+    {
+      "file": "brief.md",
+      "original_snapshot_sha256": "fb2e72378256a2168668b0b06689a28d01ad4ad40a6e0981ce113381bd45c7d1",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "fb2e72378256a2168668b0b06689a28d01ad4ad40a6e0981ce113381bd45c7d1",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    }
+  ],
+  "source_refs": [
+    "S0003",
+    "S0071",
+    "S0072"
+  ],
+  "verified_at": "2026-11-24T10:28:30+08:00",
+  "historical_record": true,
+  "scope": "Historical entry/export observation plus saved-file retrieval. No new app execution and no inferred cloud input retention."
+}

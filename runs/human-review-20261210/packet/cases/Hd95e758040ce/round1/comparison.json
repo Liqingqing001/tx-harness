@@ -1,0 +1,8 @@
+{
+  "local_upload_or_input_comparison": {
+    "meeting-a.txt": true,
+    "meeting-b.txt": true
+  },
+  "first_round_local_snapshot_retained": null,
+  "actual_scope": "locally accessed inputs and outputs"
+}

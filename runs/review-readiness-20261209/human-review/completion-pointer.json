@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-12-10",
+  "status": "reviewer01_return_sealed_and_adjudicated",
+  "reviewers_by_declaration": 1,
+  "ai_assistance_disclosed": "分析需求",
+  "items": 73,
+  "disagreements": 9,
+  "prior_preparation_status_is_historical_snapshot": true,
+  "result": "runs/human-review-20261210/README.md"
+}

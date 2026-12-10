@@ -1,6 +1,8 @@
 # 12月9日：P0补修与人员盲核准备
 
-按[老师W7要求](https://github.com/Liqingqing001/tx-harness/issues/1)和[W8验收](https://github.com/Liqingqing001/tx-harness/issues/2)推进。**P0程序校验与漏项回归已通过；人员独立复核尚未完成。旧评分不变。**
+**12月10日更新：已收复核人01的73项声明复核并完成协调方分歧裁决，见[人员复核记录](../human-review-20261210/README.md)。以下保留12月9日准备阶段的范围与规则，准备状态JSON是历史快照。**
+
+按[老师W7要求](https://github.com/Liqingqing001/tx-harness/issues/1)和[W8验收](https://github.com/Liqingqing001/tx-harness/issues/2)推进。**P0已通过；人员准备阶段状态见下表，后续结果以12月10日记录为准。旧评分不变。**
 
 | 本次交付 | 状态与证据 |
 | --- | --- |
@@ -8,7 +10,7 @@
 | 完整性校验 | [通过，0错误](p0-integrity-report.json)；核对完整分母、唯一映射、文件/回执覆盖、原件与匿名件哈希、声明的脱敏和封存后改动 |
 | 漏项回归 | [13项测试通过](p0-regression-report.json)；[历史89项](p0/historical-omissions.csv)全部故意漏交付证据后89/89检出；还检查损坏、错轮、错映射、重复评分项、部分回执和未登记文件 |
 | 人员盲核材料 | [准备检查通过](human-review/preparation-audit.json)，共73项；[填写说明](human-review/reviewer-guide.md)、[空表](human-review/review-blank.csv) |
-| 真实人员复核 | **待安排，完成人数0**；材料准备或新AI会话不等于人员独立复核 |
+| 真实人员复核 | 12月9日准备时为0；12月10日已收复核人01声明及73项表，封存与裁决见后续记录 |
 
 ## 如何复算P0
 

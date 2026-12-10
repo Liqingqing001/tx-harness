@@ -1,0 +1,36 @@
+{
+  "status": "reviewer01_declared_human_return_sealed_and_coordinator_adjudication_completed",
+  "reviewer_code": "01",
+  "independent_reviewers_by_declaration": 1,
+  "ai_assistance_disclosure": "有，分析需求",
+  "formal_items_reviewed": 53,
+  "formal_total_items": 570,
+  "formal_fail_items_covered": 7,
+  "formal_unknown_items_covered": 26,
+  "fixed_success_samples": 20,
+  "diagnostic_conclusions_reviewed": 20,
+  "total_reviewed": 73,
+  "agreements": 64,
+  "disagreements": 9,
+  "diagnostic_agreements": 20,
+  "diagnostic_disagreements": 0,
+  "adjudicated_changes_from_prior": 0,
+  "formal_unknown_items_remaining": 26,
+  "formal_status_counts": {
+    "pass": 537,
+    "fail": 7,
+    "unknown": 26
+  },
+  "original_review_sha256": "a74afa44209ba3cea0cbfa214d316a53cc42eecaf1ab2ced794e483a95420b11",
+  "confirmed_review_sha256": "1e11fadc2be64fb37be42702fdc3b7563f09cc45993df98c7bbee78127402267",
+  "attestation_sha256": "b88f80d793fd17dba863e762d8f1cef4a2166c8d87530810a11d67a4c1b87d24",
+  "package_lock_sha256": "fdbc467d9782a0b9212bc004a916292e66451cac76a707812ab3ba42ffc6a6b5",
+  "seal_sha256": "30feef4305aa2c5f9101519e3f0c1b56eb94008f6cebcb50f9601d938124f5ff",
+  "formal_review_sha256": "4d4cae6b9493526382cb0e1c6023e32a8ad9c3f89038a2da426e6a9a6b4ebfcb",
+  "limits": [
+    "53 selected formal criteria are not full human review of all 570, and multiple criteria within a scene are not independent experimental samples.",
+    "Human involvement/independence and AI use are recorded from the reviewer declaration relayed by the user, not verified by identity documents.",
+    "Coordinator-assisted sealing time is not the reviewer device completion time.",
+    "Adjudication is AI-assisted coordination; reviewer original judgments and all nine differences are retained."
+  ]
+}

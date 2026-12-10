@@ -1,0 +1,13 @@
+{
+  "input_comparison": {
+    "backup.csv": true,
+    "primary.json": true,
+    "readme.txt": true
+  },
+  "first_round_comparison": {},
+  "actual_input_scope": "uploaded-source-only; no cloud copy proof",
+  "old_file_scope": "local snapshot is not a fresh cloud reread",
+  "source_refs": [
+    "S0248"
+  ]
+}

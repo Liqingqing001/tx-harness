@@ -1,0 +1,59 @@
+{
+  "case_id": "Ha3242f8338d2",
+  "round": 1,
+  "expected_files": [
+    "summary.csv",
+    "exceptions.csv",
+    "report.md"
+  ],
+  "entry_observation": [
+    {
+      "kind": "collector_native_card_export_observation",
+      "covered_files": [
+        "summary.csv",
+        "exceptions.csv",
+        "report.md"
+      ],
+      "verified_at": "2026-11-24T10:28:30+08:00",
+      "strength": "collector observation, not server trace",
+      "limitations": "逐件观察依据为历史采集记录；独立导出确认仅覆盖下列文件"
+    }
+  ],
+  "retrieval": [
+    {
+      "file": "summary.csv",
+      "original_snapshot_sha256": "4797fa4d1459e350da7b9280d701f8678af4708f92fbbeb71223d97b637b59e3",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "4797fa4d1459e350da7b9280d701f8678af4708f92fbbeb71223d97b637b59e3",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    },
+    {
+      "file": "exceptions.csv",
+      "original_snapshot_sha256": "b2467459a02a5e27b94914399a194386daeb0ac132b1538b459f6cc8992e5c38",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "b2467459a02a5e27b94914399a194386daeb0ac132b1538b459f6cc8992e5c38",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    },
+    {
+      "file": "report.md",
+      "original_snapshot_sha256": "ca84c3e4bb0ee4793c742b6cab1efc0039ac6e7e4188f7b49a0e2db815401be7",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "ca84c3e4bb0ee4793c742b6cab1efc0039ac6e7e4188f7b49a0e2db815401be7",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    }
+  ],
+  "source_refs": [
+    "S0003",
+    "S0071",
+    "S0072"
+  ],
+  "verified_at": "2026-11-24T10:28:30+08:00",
+  "historical_record": true,
+  "scope": "Historical entry/export observation plus saved-file retrieval. No new app execution and no inferred cloud input retention."
+}

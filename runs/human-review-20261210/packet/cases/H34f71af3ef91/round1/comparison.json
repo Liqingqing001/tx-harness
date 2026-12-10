@@ -1,0 +1,8 @@
+{
+  "local_upload_or_input_comparison": {
+    "meeting-a.txt": true,
+    "meeting-b.txt": true
+  },
+  "first_round_local_snapshot_retained": null,
+  "actual_scope": "local upload source only; cloud input and retained originals not proven"
+}

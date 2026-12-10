@@ -1,0 +1,15 @@
+{
+  "input_comparison": {
+    "meeting-a.txt": true,
+    "meeting-b.txt": true
+  },
+  "first_round_comparison": {
+    "actions.csv": true,
+    "brief.md": true
+  },
+  "actual_input_scope": "uploaded-source-only; no cloud copy proof",
+  "old_file_scope": "local snapshot is not a fresh cloud reread",
+  "source_refs": [
+    "S0198"
+  ]
+}

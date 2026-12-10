@@ -1,0 +1,14 @@
+{
+  "command": "python scripts/summarize_initial_review.py <temporary copy of post-adjudication-formal-review.csv named final-review.csv> --final",
+  "source_sha256": "4d4cae6b9493526382cb0e1c6023e32a8ad9c3f89038a2da426e6a9a6b4ebfcb",
+  "score_function_source_sha256": "49013ca08f1b79d7518e26d2b919cc9d40195bedc14f63fb317fae2f594c5b6c",
+  "product_table": [
+    "| Codex | 12/0/0 | 12/12 | 100.0 |",
+    "| WorkBuddy | 10/1/1 | 10/12–11/12 | 98.2–98.7 |",
+    "| DSH | 12/0/0 | 12/12 | 100.0 |",
+    "| 元宝专家模式 | 0/2/10 | 0/12–10/12 | 77.6–97.8 |",
+    "| 豆包工作 | 11/1/0 | 11/12 | 99.4 |"
+  ],
+  "all_five_recalculated_match": true,
+  "score_rules_changed": false
+}

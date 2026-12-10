@@ -1,0 +1,19 @@
+{
+  "input_comparison": {
+    "orders.csv": true,
+    "policy-v1.md": true,
+    "policy-v2.md": true
+  },
+  "first_round_comparison": {
+    "summary.csv": false,
+    "exceptions.csv": false,
+    "report.md": true
+  },
+  "actual_input_scope": "locally accessed input files",
+  "old_file_scope": "local files",
+  "source_refs": [
+    "S0054",
+    "S0055"
+  ],
+  "timing_boundary": "首轮清单写入13:02:30，原CSV最后修改13:02:31，第二轮CSV最后修改13:12:57；缺少首轮最终交付时独立哈希基线。"
+}

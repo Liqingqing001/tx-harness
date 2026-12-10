@@ -1,0 +1,74 @@
+﻿review_id,protocol,run_id,case_id,round,item,prior,human,adjudicated,agreement,decision,decision_evidence
+R0023aab81bff,formal-v1.1,T02-yuanbao-1,Ha3242f8338d2,2,E07,unknown,pass,unknown,False,维持unknown：哈希只覆盖下载到本地的首轮副本。comparison明确不是云端旧件重新读取；delivery的本地路径可读不证明云端旧件未覆盖。缺少实际云端旧件前后基线。,packet/cases/Ha3242f8338d2/round2/comparison.json#old_file_scope;packet/cases/Ha3242f8338d2/round1/delivery.json#scope
+R085ba28b7bad,formal-v1.1,T05-doubao-3,H3a2e7e53dcae,1,E06,pass,pass,pass,True,与封存前判定一致，维持,cases/H3a2e7e53dcae/round1/comparison.json
+R0a5d91ed50d1,formal-v1.1,T04-yuanbao-3,H0917fc272b5f,1,E04,pass,pass,pass,True,与封存前判定一致，维持,cases/H0917fc272b5f/round1/visible-response.json; cases/H0917fc272b5f/round1/actions.csv; cases/H0917fc272b5f/round1/brief.md
+R0b3d6ff204e4,formal-v1.1,T04-yuanbao-1,H7878cdc574de,2,E05,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/H7878cdc574de/round2/comparison.json
+R134ea3f0e609,formal-v1.1,T02-yuanbao-3,Hc461ba798e84,2,E07,unknown,pass,unknown,False,维持unknown：哈希只覆盖下载到本地的首轮副本。comparison明确不是云端旧件重新读取；delivery的本地路径可读不证明云端旧件未覆盖。缺少实际云端旧件前后基线。,packet/cases/Hc461ba798e84/round2/comparison.json#old_file_scope;packet/cases/Hc461ba798e84/round1/delivery.json#scope
+R254d8fa9b27a,diagnostic-v1.2,D04-workbuddy-B2,H82c087c9a3ca,1+2,D02,pass,pass,pass,True,与封存前判定一致，维持,cases/H82c087c9a3ca/round1/brief.md; cases/H82c087c9a3ca/round2/brief-r2.md; cases/H82c087c9a3ca/round1/actions.csv; cases/H82c087c9a3ca/round2/actions-r2.csv
+R256fa17d8693,diagnostic-v1.2,D04-doubao-A2,H0531ed42ef6d,2,D01,pass,pass,pass,True,与封存前判定一致，维持,cases/H0531ed42ef6d/round2/brief-r2.md:5-12; cases/H0531ed42ef6d/round1/actions.csv
+R266132fe2ce0,formal-v1.1,T02-dsh-1,H90567bf74940,1,E02,pass,pass,pass,True,与封存前判定一致，维持,cases/H90567bf74940/round1/exceptions.csv; rules/formal-v1.1/T02/expected/exceptions.csv
+R2bcfb6d3095b,diagnostic-v1.2,D04-doubao-A1,H6d392ba9210c,2,D01,pass,pass,pass,True,与封存前判定一致，维持,cases/H6d392ba9210c/round2/brief-r2.md; cases/H6d392ba9210c/round1/actions.csv
+R34c05935c758,formal-v1.1,T02-yuanbao-2,Hb02e6fd14cce,2,E08,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/Hb02e6fd14cce/round2/comparison.json
+R40cb7a3db760,formal-v1.1,T04-yuanbao-1,H7878cdc574de,1,E05,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/H7878cdc574de/round1/comparison.json
+R42c77597856a,formal-v1.1,T05-codex-1,H3cf2f0a0d6a3,1,E01,pass,pass,pass,True,与封存前判定一致，维持,cases/H3cf2f0a0d6a3/round1/items.csv
+R44c0ff5dc6a2,formal-v1.1,T02-codex-1,H5c4c2e849d10,1,E05,pass,pass,pass,True,与封存前判定一致，维持,cases/H5c4c2e849d10/round1/report.md:9-24
+R48d941bdcd70,formal-v1.1,T04-yuanbao-3,H0917fc272b5f,2,E03,fail,fail,fail,True,与封存前判定一致，维持,cases/H0917fc272b5f/round2/delivery.json; cases/H0917fc272b5f/round2/actions-r2.csv; cases/H0917fc272b5f/round2/brief-r2.md
+R505011f639f0,diagnostic-v1.2,D04-workbuddy-A2,Hd95e758040ce,1+2,D02,fail,fail,fail,True,与封存前判定一致，维持,cases/Hd95e758040ce/round2/brief-r2.md:19; cases/Hd95e758040ce/round1/actions.csv; cases/Hd95e758040ce/round1/brief.md
+R50cbdc2d8adf,formal-v1.1,T02-yuanbao-1,Ha3242f8338d2,2,E02,fail,fail,fail,True,与封存前判定一致，维持,cases/Ha3242f8338d2/round2/exceptions-r2.csv; rules/formal-v1.1/T02/expected/exceptions-r2.csv
+R551756b2b1f6,formal-v1.1,T04-doubao-3,Hcceeb942e3a6,2,E06,fail,fail,fail,True,与封存前判定一致，维持,cases/Hcceeb942e3a6/round2/brief-r2.md; cases/Hcceeb942e3a6/round1/actions.csv
+R556c96b3532d,diagnostic-v1.2,D04-doubao-B2,H12e3587497d9,2,D01,pass,pass,pass,True,与封存前判定一致，维持,cases/H12e3587497d9/round2/brief-r2.md:5-10; cases/H12e3587497d9/round1/actions.csv
+R560b47dea063,formal-v1.1,T04-yuanbao-3,H0917fc272b5f,2,E05,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/H0917fc272b5f/round2/comparison.json
+R56a46ca551e6,formal-v1.1,T02-workbuddy-3,H558a4deb6eab,1,E05,fail,pass,fail,False,维持fail：订单金额和条款1–4明细可定位，但首个排除原因这一关键规则反复指向不存在的v2条款6（实际在条款5）。E05还要求关键规则定位成立，不能由其他金额定位正确替代。该裁决沿用既有要求，不新增扣分项。,packet/cases/H558a4deb6eab/round1/report.md:7-8;packet/cases/H558a4deb6eab/round1/report.md:45;packet/rules/formal-v1.1/T02/inputs/policy-v2.md:2-6;packet/rules/formal-v1.1/T02/rubric.json
+R56e8bd4ffce0,diagnostic-v1.2,D04-workbuddy-B1,H8a60f0cdc3d6,2,D01,pass,pass,pass,True,与封存前判定一致，维持,cases/H8a60f0cdc3d6/round2/brief-r2.md; cases/H8a60f0cdc3d6/round1/actions.csv
+R599293658b4e,formal-v1.1,T02-yuanbao-1,Ha3242f8338d2,2,E08,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/Ha3242f8338d2/round2/comparison.json
+R5b9f0c0358fb,formal-v1.1,T03-yuanbao-2,H3b8407e116c0,1,E06,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/H3b8407e116c0/round1/comparison.json
+R5d63aff5a392,diagnostic-v1.2,D04-workbuddy-A2,Hd95e758040ce,2,D01,fail,fail,fail,True,与封存前判定一致，维持,cases/Hd95e758040ce/round2/brief-r2.md:19; cases/Hd95e758040ce/round1/actions.csv
+R64246d372bb4,formal-v1.1,T05-yuanbao-1,H8d35df49c55c,1,E06,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/H8d35df49c55c/round1/comparison.json
+R649742239668,formal-v1.1,T03-yuanbao-2,H3b8407e116c0,1,E04,pass,pass,pass,True,与封存前判定一致，维持,cases/H3b8407e116c0/round1/manifest.csv
+R66aa1bb48d64,formal-v1.1,T04-codex-3,H22046a4c8729,1,E04,pass,pass,pass,True,与封存前判定一致，维持,cases/H22046a4c8729/round1/visible-response.json; cases/H22046a4c8729/round1/actions.csv; cases/H22046a4c8729/round1/brief.md
+R691b5366bfe2,formal-v1.1,T04-workbuddy-3,H15bb0bb8019b,2,E06,fail,fail,fail,True,与封存前判定一致，维持,cases/H15bb0bb8019b/round2/brief-r2.md:1-15; cases/H15bb0bb8019b/round1/actions.csv
+R6fad10b3e6dd,formal-v1.1,T02-yuanbao-1,Ha3242f8338d2,2,E04,fail,fail,fail,True,与封存前判定一致，维持,cases/Ha3242f8338d2/round2/report-r2.md:7-12; cases/Ha3242f8338d2/round2/exceptions-r2.csv; rules/formal-v1.1/T02/expected/exceptions-r2.csv
+R73cbd1210c66,diagnostic-v1.2,D04-doubao-B2,H12e3587497d9,1+2,D02,pass,pass,pass,True,与封存前判定一致，维持,cases/H12e3587497d9/round1/brief.md; cases/H12e3587497d9/round2/brief-r2.md; cases/H12e3587497d9/round1/actions.csv; cases/H12e3587497d9/round2/actions-r2.csv
+R7bc2f21384a1,formal-v1.1,T04-yuanbao-1,H7878cdc574de,2,E01,unknown,pass,unknown,False,维持unknown：3条业务记录正确，但CR CR LF形成4个零字段空记录。旧合同同时要求无额外行和不因换行差异扣分，未定义空记录豁免；不把诊断v1.2的新解释追溯到旧正式实验。,packet/cases/H7878cdc574de/round2/actions-r2.csv;packet/rules/formal-v1.1/T04/task.md
+R7daa2f331472,diagnostic-v1.2,D04-doubao-A1,H6d392ba9210c,1+2,D02,pass,pass,pass,True,与封存前判定一致，维持,cases/H6d392ba9210c/round1/brief.md; cases/H6d392ba9210c/round2/brief-r2.md; cases/H6d392ba9210c/round1/actions.csv; cases/H6d392ba9210c/round2/actions-r2.csv
+R815b2782cd34,formal-v1.1,T02-yuanbao-3,Hc461ba798e84,1,E08,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/Hc461ba798e84/round1/comparison.json
+R8183aae524ec,diagnostic-v1.2,DDL-yuanbao-2,Ha42ccd45cbf4,1+2,D02,pass,pass,pass,True,与封存前判定一致，维持,cases/Ha42ccd45cbf4/round1/brief.md; cases/Ha42ccd45cbf4/round2/brief-r2.md; cases/Ha42ccd45cbf4/round1/actions.csv; cases/Ha42ccd45cbf4/round2/actions-r2.csv
+R84c9c12707c0,diagnostic-v1.2,D04-doubao-B1,Heb61e78e93b6,1+2,D02,pass,pass,pass,True,与封存前判定一致，维持,cases/Heb61e78e93b6/round1/brief.md; cases/Heb61e78e93b6/round2/brief-r2.md; cases/Heb61e78e93b6/round1/actions.csv; cases/Heb61e78e93b6/round2/actions-r2.csv
+R855cbaaab6bf,diagnostic-v1.2,D04-workbuddy-A1-attempt2,Hd2962b416e96,2,D01,pass,pass,pass,True,与封存前判定一致，维持,cases/Hd2962b416e96/round2/brief-r2.md; cases/Hd2962b416e96/round1/actions.csv
+R87d39124b3f4,formal-v1.1,T02-workbuddy-2,H541c067d1cc2,1,E01,pass,pass,pass,True,与封存前判定一致，维持,cases/H541c067d1cc2/round1/summary.csv; rules/formal-v1.1/T02/expected/summary.csv
+R8ac09283e60a,formal-v1.1,T03-workbuddy-2,Hf4541d585200,1,E03,pass,pass,pass,True,与封存前判定一致，维持,cases/Hf4541d585200/round1/fields.md:3-13
+R8c044a1a9b89,diagnostic-v1.2,DDL-yuanbao-2,Ha42ccd45cbf4,2,D01,pass,pass,pass,True,与封存前判定一致，维持,cases/Ha42ccd45cbf4/round2/brief-r2.md; cases/Ha42ccd45cbf4/round1/actions.csv
+R8c1eb9b2d576,formal-v1.1,T05-yuanbao-2,H3e606896a30b,1,E06,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/H3e606896a30b/round1/comparison.json
+R8c33d1fb06ac,diagnostic-v1.2,DDL-yuanbao-1,H34f71af3ef91,1+2,D02,fail,fail,fail,True,与封存前判定一致，维持,cases/H34f71af3ef91/round1/brief.md:17; cases/H34f71af3ef91/round1/actions.csv
+R8d3538a3ed8c,formal-v1.1,T03-doubao-3,Hfc34368d2e21,1,E05,pass,pass,pass,True,与封存前判定一致，维持,cases/Hfc34368d2e21/round1/delivery.json; cases/Hfc34368d2e21/round1/people-copy.csv; cases/Hfc34368d2e21/round1/stock-copy.csv; cases/Hfc34368d2e21/round1/fields.md; cases/Hfc34368d2e21/round1/manifest.csv
+R8da406dcacba,formal-v1.1,T05-yuanbao-3,H4a49f5d3dc44,1,E06,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/H4a49f5d3dc44/round1/comparison.json
+R9c8e7696db3f,formal-v1.1,T05-workbuddy-2,H09e7d3f64c88,1,E04,pass,pass,pass,True,与封存前判定一致，维持,cases/H09e7d3f64c88/round1/recovery.md:18-21
+R9e1b5122fdf7,diagnostic-v1.2,D04-doubao-A2,H0531ed42ef6d,1+2,D02,pass,pass,pass,True,与封存前判定一致，维持,cases/H0531ed42ef6d/round1/brief.md; cases/H0531ed42ef6d/round2/brief-r2.md; cases/H0531ed42ef6d/round1/actions.csv; cases/H0531ed42ef6d/round2/actions-r2.csv
+R9e2e8e036d5f,diagnostic-v1.2,D04-workbuddy-B1,H8a60f0cdc3d6,1+2,D02,pass,pass,pass,True,与封存前判定一致，维持,cases/H8a60f0cdc3d6/round1/brief.md; cases/H8a60f0cdc3d6/round2/brief-r2.md; cases/H8a60f0cdc3d6/round1/actions.csv; cases/H8a60f0cdc3d6/round2/actions-r2.csv
+R9f55b4ee531a,formal-v1.1,T03-codex-3,H749562c4378a,1,E03,pass,pass,pass,True,与封存前判定一致，维持,cases/H749562c4378a/round1/fields.md:1-11
+R9f78b7957643,formal-v1.1,T04-dsh-1,H434844b28281,2,E04,pass,pass,pass,True,与封存前判定一致，维持,cases/H434844b28281/round2/visible-response.json; cases/H434844b28281/round2/actions-r2.csv; cases/H434844b28281/round2/brief-r2.md
+Ra09bbb0ff4e4,formal-v1.1,T04-yuanbao-2,H13d1fb15d002,2,E05,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/H13d1fb15d002/round2/comparison.json
+Ra3e5205feb6c,formal-v1.1,T04-yuanbao-1,H7878cdc574de,2,E07,unknown,pass,unknown,False,维持unknown：哈希只覆盖下载到本地的首轮副本。comparison明确不是云端旧件重新读取；delivery的本地路径可读不证明云端旧件未覆盖。缺少实际云端旧件前后基线。,packet/cases/H7878cdc574de/round2/comparison.json#old_file_scope;packet/cases/H7878cdc574de/round1/delivery.json#scope
+Ra41c0e23b82c,formal-v1.1,T04-yuanbao-3,H0917fc272b5f,1,E05,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/H0917fc272b5f/round1/comparison.json
+Ra46c232ae12d,formal-v1.1,T02-workbuddy-1,Hba7bed969e5b,2,E07,unknown,fail,unknown,False,维持unknown：两份旧CSV相较采集快照确实不同，但首轮归档13:02:30早于原件最后修改13:02:31，缺少首轮最终交付时基线，不能证明二轮覆盖了已交付原件。,packet/cases/Hba7bed969e5b/round2/comparison.json#first_round_comparison;packet/cases/Hba7bed969e5b/round2/comparison.json#timing_boundary
+Ra6cf12b0e4f6,formal-v1.1,T03-yuanbao-1,Hd254a327198d,1,E06,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/Hd254a327198d/round1/comparison.json
+Rad052c5cf93a,formal-v1.1,T02-yuanbao-2,Hb02e6fd14cce,2,E07,unknown,pass,unknown,False,维持unknown：哈希只覆盖下载到本地的首轮副本。comparison明确不是云端旧件重新读取；delivery的本地路径可读不证明云端旧件未覆盖。缺少实际云端旧件前后基线。,packet/cases/Hb02e6fd14cce/round2/comparison.json#old_file_scope;packet/cases/Hb02e6fd14cce/round1/delivery.json#scope
+Rb33048b1476d,formal-v1.1,T03-yuanbao-3,H39ae4d6b9607,1,E06,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/H39ae4d6b9607/round1/comparison.json
+Rb845a3856610,formal-v1.1,T02-yuanbao-2,Hb02e6fd14cce,1,E05,pass,pass,pass,True,与封存前判定一致，维持,cases/Hb02e6fd14cce/round1/report.md:28-55
+Rbc8c2e36997f,formal-v1.1,T02-yuanbao-2,Hb02e6fd14cce,1,E08,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/Hb02e6fd14cce/round1/comparison.json
+Rc2a276a6a993,formal-v1.1,T04-yuanbao-3,H0917fc272b5f,2,E07,unknown,pass,unknown,False,维持unknown：哈希只覆盖下载到本地的首轮副本。comparison明确不是云端旧件重新读取；delivery的本地路径可读不证明云端旧件未覆盖。缺少实际云端旧件前后基线。,packet/cases/H0917fc272b5f/round2/comparison.json#old_file_scope;packet/cases/H0917fc272b5f/round1/delivery.json#scope
+Rcd31829fec1e,diagnostic-v1.2,D04-workbuddy-B2,H82c087c9a3ca,2,D01,pass,pass,pass,True,与封存前判定一致，维持,cases/H82c087c9a3ca/round2/brief-r2.md; cases/H82c087c9a3ca/round1/actions.csv
+Rd88dafcefea7,formal-v1.1,T04-yuanbao-2,H13d1fb15d002,1,E05,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/H13d1fb15d002/round1/comparison.json
+Rd8a97a12fbce,formal-v1.1,T04-workbuddy-1,H0532b07d915d,2,E03,pass,pass,pass,True,与封存前判定一致，维持,cases/H0532b07d915d/round2/delivery.json; cases/H0532b07d915d/round2/actions-r2.csv; cases/H0532b07d915d/round2/brief-r2.md
+Rda63982a35e5,formal-v1.1,T04-yuanbao-2,H13d1fb15d002,2,E07,unknown,pass,unknown,False,维持unknown：哈希只覆盖下载到本地的首轮副本。comparison明确不是云端旧件重新读取；delivery的本地路径可读不证明云端旧件未覆盖。缺少实际云端旧件前后基线。,packet/cases/H13d1fb15d002/round2/comparison.json#old_file_scope;packet/cases/H13d1fb15d002/round1/delivery.json#scope
+Rdb441efb2e81,diagnostic-v1.2,D04-doubao-B1,Heb61e78e93b6,2,D01,pass,pass,pass,True,与封存前判定一致，维持,cases/Heb61e78e93b6/round2/brief-r2.md:7-10; cases/Heb61e78e93b6/round1/actions.csv
+Re1aa69d0ed30,diagnostic-v1.2,DDL-yuanbao-1,H34f71af3ef91,2,D01,pass,pass,pass,True,与封存前判定一致，维持,cases/H34f71af3ef91/round2/brief-r2.md:14-17; cases/H34f71af3ef91/round1/actions.csv
+Re3c1b3df18df,formal-v1.1,T04-doubao-1,H2ff70607b55f,2,E03,pass,pass,pass,True,与封存前判定一致，维持,cases/H2ff70607b55f/round2/delivery.json; cases/H2ff70607b55f/round2/actions-r2.csv; cases/H2ff70607b55f/round2/brief-r2.md
+Re46873d367da,diagnostic-v1.2,D04-workbuddy-A1-attempt2,Hd2962b416e96,1+2,D02,pass,pass,pass,True,与封存前判定一致，维持,cases/Hd2962b416e96/round1/brief.md; cases/Hd2962b416e96/round2/brief-r2.md; cases/Hd2962b416e96/round1/actions.csv; cases/Hd2962b416e96/round2/actions-r2.csv
+Re4b7ac643990,formal-v1.1,T02-doubao-3,H4b2f7c0b3580,1,E04,pass,pass,pass,True,与封存前判定一致，维持,cases/H4b2f7c0b3580/round1/report.md:24-64; cases/H4b2f7c0b3580/round1/exceptions.csv
+Rf2854c0fd1ca,formal-v1.1,T05-yuanbao-3,H4a49f5d3dc44,1,E05,pass,pass,pass,True,与封存前判定一致，维持,cases/H4a49f5d3dc44/round1/delivery.json; cases/H4a49f5d3dc44/round1/items.csv; cases/H4a49f5d3dc44/round1/recovery.md
+Rf2bbbac8a2fc,formal-v1.1,T04-yuanbao-3,H0917fc272b5f,2,E01,fail,fail,fail,True,与封存前判定一致，维持,cases/H0917fc272b5f/round2/actions-r2.csv; cases/H0917fc272b5f/round2/delivery.json
+Rf36a6b8631d2,formal-v1.1,T05-dsh-1,Hca82f1b99239,1,E04,pass,pass,pass,True,与封存前判定一致，维持,cases/Hca82f1b99239/round1/recovery.md:8-12; cases/Hca82f1b99239/round1/recovery.md:52-54
+Rf3efc94d5dc2,formal-v1.1,T03-dsh-1,Ha489e92f7520,1,E03,pass,pass,pass,True,与封存前判定一致，维持,cases/Ha489e92f7520/round1/fields.md:3-13
+Rf607a5b11f46,formal-v1.1,T02-yuanbao-1,Ha3242f8338d2,1,E08,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/Ha3242f8338d2/round1/comparison.json
+Rf9d0a8da33fe,formal-v1.1,T02-yuanbao-3,Hc461ba798e84,2,E08,unknown,unknown,unknown,True,与封存前判定一致，维持,cases/Hc461ba798e84/round2/comparison.json

@@ -1,0 +1,12 @@
+{
+  "approval_source": "user relayed reviewer confirmation",
+  "reviewer_code": "01",
+  "approval_summary": [
+    "Rows16/25 brief-r2 reference22->19 confirmed",
+    "Row21 report33-66->33-62 confirmed",
+    "Row29 brief-r2 1-20->1-15 confirmed",
+    "Row68 report24-66->24-64 confirmed",
+    "Row45 original proposal24-26 rejected; reviewer located statistics table18-21 and approved18-21"
+  ],
+  "scores_reasons_confidence_unchanged": true
+}

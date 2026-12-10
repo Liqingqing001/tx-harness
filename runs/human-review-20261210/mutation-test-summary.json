@@ -1,0 +1,7 @@
+{
+  "command": "python scripts/test_compare_human_review.py",
+  "tests_run": 8,
+  "passed": true,
+  "synthetic_fixtures_only": true,
+  "includes_invalid_seal_rejection_before_private_key_read": true
+}

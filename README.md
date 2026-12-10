@@ -10,7 +10,10 @@
 12月2日新增[10场诊断实验](reports/2026-12-02-diagnostic.md)：WorkBuddy出现一次变更说明旧值错误；豆包未重现旧问题；元宝两场立即/延时取件成功。旧正式成绩保留。[诊断方案](runs/diagnostic-v1.2-20261202/plan.md) · [逐场结果](runs/diagnostic-v1.2-20261202/results.csv) · [归因案例](runs/diagnostic-v1.2-20261202/case-notes/)
 
 
-12月9日按老师Issue补齐[P0复核证据链](runs/review-readiness-20261209/README.md)：60场/90轮/570项/240份产物完整映射，13项回归通过，历史89项漏证据全部检出。73项人员盲核材料已准备，**真实人员复核待安排，旧评分未改**。[本周进展](reports/2026-12-09-review-readiness.md)
+12月9日按老师Issue补齐[P0复核证据链](runs/review-readiness-20261209/README.md)：60场/90轮/570项/240份产物完整映射，13项回归通过，历史89项漏证据全部检出。73项人员盲核材料已准备，12月9日准备时人员复核待安排；12月10日已收01号复核并裁决，旧评分未改。[本周进展](reports/2026-12-09-review-readiness.md)
+
+
+12月10日已收复核人01的73项判断并封存（声明披露AI辅助分析需求）。64项一致、9处分歧已逐项裁决；旧分数不变，26项正式未决保留。[人员复核结果与现行评分](reports/2026-12-10-human-review.md) · [原表、声明与裁决](runs/human-review-20261210/README.md)
 
 ## 仓库文件树
 
@@ -48,6 +51,7 @@ tx-harness/
 │   ├── TEMPLATE.md                 单次运行的记录模板
 │   ├── pilot-20261119/             校准试跑原件，按任务、产品、轮次保存
 │   │   └── artifact-manifest.json  试跑原件清单与文件指纹
+│   ├── human-review-20261210/     人员原表、确认修订、封存、73项对照、9项裁决和原材料
 │   ├── diagnostic-v1.2-20261202/    本周10场诊断：方案冻结、每轮原件、事件、对照结果和两份归因案例
 │   │   ├── plan.md / rubric-v1.2.md  诊断方案与后续评分边界
 │   │   ├── results.csv / audit.json  逐场结果与CSV、哈希检查

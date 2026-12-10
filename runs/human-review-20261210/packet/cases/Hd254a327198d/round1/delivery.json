@@ -1,0 +1,85 @@
+{
+  "case_id": "Hd254a327198d",
+  "round": 1,
+  "expected_files": [
+    "people-copy.csv",
+    "stock-copy.csv",
+    "fields.md",
+    "manifest.csv"
+  ],
+  "entry_observation": [
+    {
+      "kind": "collector_native_card_export_observation",
+      "covered_files": [
+        "people-copy.csv",
+        "stock-copy.csv",
+        "fields.md",
+        "manifest.csv"
+      ],
+      "verified_at": "2026-11-24T10:28:30+08:00",
+      "strength": "collector observation, not server trace",
+      "limitations": "逐件观察依据为历史采集记录；独立导出确认仅覆盖下列文件"
+    },
+    {
+      "file": "manifest.csv",
+      "time": "2026-11-23T11:22:49.587Z",
+      "kind": "collector_native_export_acknowledgement"
+    },
+    {
+      "file": "people-copy.csv",
+      "time": "2026-11-23T11:20:50.003Z",
+      "kind": "collector_native_export_acknowledgement"
+    },
+    {
+      "file": "stock-copy.csv",
+      "time": "2026-11-23T11:21:50.081Z",
+      "kind": "collector_native_export_acknowledgement"
+    }
+  ],
+  "retrieval": [
+    {
+      "file": "people-copy.csv",
+      "original_snapshot_sha256": "906f18e32819d88573dbc14ca512f161b82b6302625fc370eea27223f2ab53cc",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "906f18e32819d88573dbc14ca512f161b82b6302625fc370eea27223f2ab53cc",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    },
+    {
+      "file": "stock-copy.csv",
+      "original_snapshot_sha256": "c2b2617c847659c009096404e079e49e652b43a725d3557349d8c4e78f9d44b5",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "c2b2617c847659c009096404e079e49e652b43a725d3557349d8c4e78f9d44b5",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    },
+    {
+      "file": "fields.md",
+      "original_snapshot_sha256": "b6f64803541de5bad76aeead1ffb675298d47b186a41a3ff7325b603ed4cc5ab",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "b6f64803541de5bad76aeead1ffb675298d47b186a41a3ff7325b603ed4cc5ab",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    },
+    {
+      "file": "manifest.csv",
+      "original_snapshot_sha256": "a5809fdc79dd84de7604cc1aa04a93a6265b26ebc93eab0d43c64608b3b13e4c",
+      "original_delivery_path_readable": true,
+      "current_source_sha256": "a5809fdc79dd84de7604cc1aa04a93a6265b26ebc93eab0d43c64608b3b13e4c",
+      "current_source_equal_to_snapshot": true,
+      "readable_as_requested_format": true,
+      "original_export_error": false
+    }
+  ],
+  "source_refs": [
+    "S0003",
+    "S0071",
+    "S0072"
+  ],
+  "verified_at": "2026-11-24T10:28:30+08:00",
+  "historical_record": true,
+  "scope": "Historical entry/export observation plus saved-file retrieval. No new app execution and no inferred cloud input retention."
+}

@@ -7,9 +7,11 @@ def main():
  p=argparse.ArgumentParser();p.add_argument('--packet',type=Path,required=True);p.add_argument('--key',type=Path,required=True);p.add_argument('--review',type=Path,required=True);p.add_argument('--attestation',type=Path,required=True);p.add_argument('--seal',type=Path,required=True);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
  r=validate_submission(a.packet,a.review,a.attestation)
  if not r['ok']:raise ValueError(r['errors'])
- sealed=read(a.seal);key=read(a.key)
+ sealed=read(a.seal)
  assert sha(a.review)==sealed['review_sha256'] and sha(a.attestation)==sealed['attestation_sha256']
- assert sha(a.packet/'package-lock.json')==sealed['package_lock_sha256']==key['packet_lock_sha256']
+ assert sha(a.packet/'package-lock.json')==sealed['package_lock_sha256']
+ key=read(a.key)
+ assert sealed['package_lock_sha256']==key['packet_lock_sha256']
  prior={r['review_id']:r for r in key['assignments']};diffs=[]
  for row in rows(a.review):
   old=prior[row['review_id']]

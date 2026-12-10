@@ -1,0 +1,8 @@
+{
+  "sealed_at": "2026-12-10T15:08:16+08:00",
+  "package_lock_sha256": "fdbc467d9782a0b9212bc004a916292e66451cac76a707812ab3ba42ffc6a6b5",
+  "review_sha256": "1e11fadc2be64fb37be42702fdc3b7563f09cc45993df98c7bbee78127402267",
+  "attestation_sha256": "b88f80d793fd17dba863e762d8f1cef4a2166c8d87530810a11d67a4c1b87d24",
+  "items": 73,
+  "status": "human_submission_sealed_pending_coordinator_adjudication"
+}

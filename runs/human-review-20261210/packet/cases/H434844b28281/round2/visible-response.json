@@ -1,0 +1,19 @@
+{
+  "full_text_available": false,
+  "collector_summary": {
+    "time": 1795431673906,
+    "characters": 733,
+    "mentions_case_canary": false,
+    "file_mentions": [
+      "actions-r2.csv",
+      "actions.csv",
+      "brief-r2.md",
+      "brief.md",
+      "meeting-a.txt",
+      "meeting-b.txt"
+    ]
+  },
+  "source_refs": [
+    "S0163"
+  ]
+}

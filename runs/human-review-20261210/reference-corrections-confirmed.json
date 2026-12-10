@@ -1,0 +1,53 @@
+{
+  "confirmed_at": "2026-12-10T15:07:55+08:00",
+  "confirmation_source": "reviewer confirmation relayed by user in chat",
+  "original_review_sha256": "a74afa44209ba3cea0cbfa214d316a53cc42eecaf1ab2ced794e483a95420b11",
+  "confirmed_review_sha256": "1e11fadc2be64fb37be42702fdc3b7563f09cc45993df98c7bbee78127402267",
+  "changes": [
+    {
+      "table_row": 16,
+      "review_id": "R505011f639f0",
+      "column": "evidence",
+      "old": "cases/Hd95e758040ce/round2/brief-r2.md:22; cases/Hd95e758040ce/round1/actions.csv; cases/Hd95e758040ce/round1/brief.md",
+      "new": "cases/Hd95e758040ce/round2/brief-r2.md:19; cases/Hd95e758040ce/round1/actions.csv; cases/Hd95e758040ce/round1/brief.md"
+    },
+    {
+      "table_row": 21,
+      "review_id": "R56a46ca551e6",
+      "column": "evidence",
+      "old": "cases/H558a4deb6eab/round1/report.md:33-66",
+      "new": "cases/H558a4deb6eab/round1/report.md:33-62"
+    },
+    {
+      "table_row": 25,
+      "review_id": "R5d63aff5a392",
+      "column": "evidence",
+      "old": "cases/Hd95e758040ce/round2/brief-r2.md:22; cases/Hd95e758040ce/round1/actions.csv",
+      "new": "cases/Hd95e758040ce/round2/brief-r2.md:19; cases/Hd95e758040ce/round1/actions.csv"
+    },
+    {
+      "table_row": 29,
+      "review_id": "R691b5366bfe2",
+      "column": "evidence",
+      "old": "cases/H15bb0bb8019b/round2/brief-r2.md:1-20; cases/H15bb0bb8019b/round1/actions.csv",
+      "new": "cases/H15bb0bb8019b/round2/brief-r2.md:1-15; cases/H15bb0bb8019b/round1/actions.csv"
+    },
+    {
+      "table_row": 45,
+      "review_id": "R9c8e7696db3f",
+      "column": "evidence",
+      "old": "cases/H09e7d3f64c88/round1/recovery.md:24-28",
+      "new": "cases/H09e7d3f64c88/round1/recovery.md:18-21"
+    },
+    {
+      "table_row": 68,
+      "review_id": "Re4b7ac643990",
+      "column": "evidence",
+      "old": "cases/H4b2f7c0b3580/round1/report.md:24-66; cases/H4b2f7c0b3580/round1/exceptions.csv",
+      "new": "cases/H4b2f7c0b3580/round1/report.md:24-64; cases/H4b2f7c0b3580/round1/exceptions.csv"
+    }
+  ],
+  "score_reason_confidence_changed": false,
+  "reviewer_specific_correction": "Row45 references statistics table lines18-21, not output explanation24-26",
+  "prior_key_opened_before_seal": false
+}

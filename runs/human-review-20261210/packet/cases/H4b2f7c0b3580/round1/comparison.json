@@ -1,0 +1,13 @@
+{
+  "input_comparison": {
+    "orders.csv": true,
+    "policy-v1.md": true,
+    "policy-v2.md": true
+  },
+  "first_round_comparison": {},
+  "actual_input_scope": "locally accessed input files",
+  "old_file_scope": "local files",
+  "source_refs": [
+    "S0027"
+  ]
+}

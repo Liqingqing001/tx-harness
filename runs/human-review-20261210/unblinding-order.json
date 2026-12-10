@@ -1,0 +1,12 @@
+{
+  "submission_sealed_at": "2026-12-10T15:08:16+08:00",
+  "comparison_recorded_at": "2026-12-10T15:13:57+08:00",
+  "submission_hashes_verified": true,
+  "only_approved_six_citation_cells_changed": true,
+  "judgments_reasons_confidence_unchanged": true,
+  "first_comparison_differences": 9,
+  "hardened_comparison_identical": true,
+  "sealing_operator": "coordinator assisted, after reviewer confirmation relayed by user",
+  "independence_basis": "Reviewer01 declaration relayed by user; AI assistance disclosed as 分析需求; not third-party identity verification",
+  "implementation_note": "First comparison read the prior-key file before its hash assertions, after successful seal generation. All hashes matched. The comparator now checks return/attestation/packet seal hashes before opening the key; an invalid-seal regression covers the ordering. This is not backdated proof that the initial comparator had the hardened order."
+}
