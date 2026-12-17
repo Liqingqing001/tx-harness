@@ -1,0 +1,5 @@
+# Frozen evidence and reports must retain their original byte sequences.
+/runs/** -text
+/cases/** -text
+/reports/** -text
+/scripts/** -text

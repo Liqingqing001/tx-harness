@@ -2,7 +2,11 @@
 作者：Li Qing 李晴（Liqingqing001）
 仓库：https://github.com/Liqingqing001/tx-harness
 
-截至 11 月 24 日，60/60 场、90/90 轮正式实验已完成，570 项匿名复评与分歧裁决已封存。另有 20 场校准试跑。[最新结果与产品差距](reports/2026-11-24-final.md) · [逐轮验收](runs/formal-v1.1/2026-11-23-rounds.csv) · [最终评分](runs/formal-v1.1/review-2026-11-24/scorecard.md) · [分歧裁决](runs/formal-v1.1/review-2026-11-24/adjudications.csv)
+**12 月 17 日 · [五款主报告与 W9 人审覆盖](reports/2026-12-17-main.md)**　[全链复算](runs/w9-replay/README.md) · [9 项分歧逐条查证](runs/w9-replay/disputes.md) · [答辩准备](reports/2026-12-17-defense.md)
+
+在仓库根目录运行 `python -X utf8 -B scripts/replay_w9.py`。Windows 新克隆请关闭自动换行转换，见复算说明。正式 570 项中人审 53 项，517 项未逐项人审。匿名派生报告复查与口头答辩待完成。
+
+截至 11 月 24 日，60/60 场、90/90 轮正式实验已完成，570 项匿名复评与分歧裁决已封存。另有 20 场校准试跑。[11 月正式结果](reports/2026-11-24-final.md) · [逐轮验收](runs/formal-v1.1/2026-11-23-rounds.csv) · [最终评分](runs/formal-v1.1/review-2026-11-24/scorecard.md) · [分歧裁决](runs/formal-v1.1/review-2026-11-24/adjudications.csv)
 
 评测对象为 Codex、WorkBuddy、DeepSeek Harness（DSH）、元宝专家模式和豆包工作（独立客户端）。
 
@@ -19,7 +23,7 @@
 
 想了解每款产品能做什么，读[五款产品主要功能调研](reports/2026-11-20-product-functions.md)。
 
-看设计，从 [完整评测方案](docs/evaluation-plan-v1.md) 开始；看五款产品各自的优点和不足，读 [正式实验报告](reports/2026-11-24-final.md)；核对某个结论，到 [正式实验原件](runs/formal-v1.1/evidence/) 或 [校准试跑原件](runs/pilot-20261119/) 找对应文件。
+看设计，从 [完整评测方案](docs/evaluation-plan-v1.md) 开始；看五款产品各自的优点和不足，读 [合并主报告](reports/2026-12-17-main.md)；核对某个结论，到 [正式实验原件](runs/formal-v1.1/evidence/) 或 [校准试跑原件](runs/pilot-20261119/) 找对应文件。
 
 下面用元宝的一场订单实验展开重复目录。其他产品和轮次可按同样的命名查找。
 

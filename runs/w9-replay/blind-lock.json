@@ -1,0 +1,11 @@
+{
+  "status": "prepared_awaiting_reviewer",
+  "report_sha256": "0982bfd5649524f4395d2b47bf6b1276d18a00862c78bf032c68a451374ade2e",
+  "zip_sha256": {
+    "A": "eea887a07d53875ed45e5d6b0f0255629fffa64f6d6d90293627236d78fd8a60",
+    "B": "38f4c1487e297e21db66b742ab27d77ab0fa66c780414d8b157cf536ec556e11"
+  },
+  "private_key_file_sha256": "31113f36aafe4ca1bfef7b0d08e613d3b67ba628edd8d5225d0d383c6e112475",
+  "A_items": 9,
+  "B_items": 19
+}

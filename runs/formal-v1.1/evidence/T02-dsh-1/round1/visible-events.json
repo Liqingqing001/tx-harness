@@ -1,0 +1,88 @@
+{
+  "sent": 1795152287320,
+  "calls": [
+    {
+      "tool": "read",
+      "time": 1795152288618,
+      "file_mentions": [
+        "orders.csv"
+      ],
+      "direct_file": "orders.csv"
+    },
+    {
+      "tool": "read",
+      "time": 1795152288619,
+      "file_mentions": [
+        "policy-v1.md"
+      ],
+      "direct_file": "policy-v1.md"
+    },
+    {
+      "tool": "read",
+      "time": 1795152288620,
+      "file_mentions": [
+        "policy-v2.md"
+      ],
+      "direct_file": "policy-v2.md"
+    },
+    {
+      "tool": "write",
+      "time": 1795152293144,
+      "file_mentions": [
+        "summary.csv"
+      ],
+      "direct_file": "summary.csv"
+    },
+    {
+      "tool": "write",
+      "time": 1795152293241,
+      "file_mentions": [
+        "exceptions.csv"
+      ],
+      "direct_file": "exceptions.csv"
+    },
+    {
+      "tool": "write",
+      "time": 1795152301641,
+      "file_mentions": [
+        "exceptions.csv",
+        "orders.csv",
+        "policy-v1.md",
+        "policy-v2.md",
+        "report.md",
+        "summary.csv"
+      ],
+      "direct_file": "report.md"
+    },
+    {
+      "tool": "pwsh",
+      "time": 1795152303903,
+      "file_mentions": [
+        "exceptions.csv",
+        "summary.csv"
+      ],
+      "mentions_hash_check": false,
+      "mentions_read_operation": true,
+      "mentions_copy_operation": false
+    },
+    {
+      "tool": "present",
+      "time": 1795152306949,
+      "file_mentions": [
+        "exceptions.csv",
+        "report.md",
+        "summary.csv"
+      ]
+    }
+  ],
+  "final": {
+    "time": 1795152310042,
+    "characters": 986,
+    "mentions_case_canary": false,
+    "file_mentions": [
+      "exceptions.csv",
+      "report.md",
+      "summary.csv"
+    ]
+  }
+}

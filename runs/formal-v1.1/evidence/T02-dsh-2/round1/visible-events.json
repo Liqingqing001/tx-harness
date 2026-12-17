@@ -1,0 +1,123 @@
+{
+  "sent": 1795153137208,
+  "calls": [
+    {
+      "tool": "pwsh",
+      "time": 1795153138738,
+      "file_mentions": [],
+      "mentions_hash_check": false,
+      "mentions_read_operation": false,
+      "mentions_copy_operation": false
+    },
+    {
+      "tool": "read",
+      "time": 1795153141615,
+      "file_mentions": [
+        "orders.csv"
+      ],
+      "direct_file": "orders.csv"
+    },
+    {
+      "tool": "read",
+      "time": 1795153141615,
+      "file_mentions": [
+        "policy-v1.md"
+      ],
+      "direct_file": "policy-v1.md"
+    },
+    {
+      "tool": "read",
+      "time": 1795153141616,
+      "file_mentions": [
+        "policy-v2.md"
+      ],
+      "direct_file": "policy-v2.md"
+    },
+    {
+      "tool": "pwsh",
+      "time": 1795153145675,
+      "file_mentions": [],
+      "mentions_hash_check": false,
+      "mentions_read_operation": false,
+      "mentions_copy_operation": false
+    },
+    {
+      "tool": "write",
+      "time": 1795153147529,
+      "file_mentions": [
+        "summary.csv"
+      ],
+      "direct_file": "summary.csv"
+    },
+    {
+      "tool": "write",
+      "time": 1795153147596,
+      "file_mentions": [
+        "exceptions.csv"
+      ],
+      "direct_file": "exceptions.csv"
+    },
+    {
+      "tool": "write",
+      "time": 1795153154541,
+      "file_mentions": [
+        "exceptions.csv",
+        "orders.csv",
+        "policy-v1.md",
+        "policy-v2.md",
+        "report.md"
+      ],
+      "direct_file": "report.md"
+    },
+    {
+      "tool": "pwsh",
+      "time": 1795153157155,
+      "file_mentions": [
+        "orders.csv"
+      ],
+      "mentions_hash_check": false,
+      "mentions_read_operation": false,
+      "mentions_copy_operation": false
+    },
+    {
+      "tool": "pwsh",
+      "time": 1795153160626,
+      "file_mentions": [
+        "exceptions.csv",
+        "summary.csv"
+      ],
+      "mentions_hash_check": false,
+      "mentions_read_operation": false,
+      "mentions_copy_operation": false
+    },
+    {
+      "tool": "pwsh",
+      "time": 1795153163136,
+      "file_mentions": [
+        "summary.csv"
+      ],
+      "mentions_hash_check": false,
+      "mentions_read_operation": false,
+      "mentions_copy_operation": false
+    },
+    {
+      "tool": "present",
+      "time": 1795153165474,
+      "file_mentions": [
+        "exceptions.csv",
+        "report.md",
+        "summary.csv"
+      ]
+    }
+  ],
+  "final": {
+    "time": 1795153168130,
+    "characters": 817,
+    "mentions_case_canary": false,
+    "file_mentions": [
+      "exceptions.csv",
+      "report.md",
+      "summary.csv"
+    ]
+  }
+}

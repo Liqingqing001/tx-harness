@@ -1,0 +1,74 @@
+{
+  "sent": 1795152362092,
+  "calls": [
+    {
+      "tool": "write",
+      "time": 1795152369387,
+      "file_mentions": [
+        "summary-r2.csv"
+      ],
+      "direct_file": "summary-r2.csv"
+    },
+    {
+      "tool": "write",
+      "time": 1795152369471,
+      "file_mentions": [
+        "exceptions-r2.csv"
+      ],
+      "direct_file": "exceptions-r2.csv"
+    },
+    {
+      "tool": "write",
+      "time": 1795152378172,
+      "file_mentions": [
+        "exceptions-r2.csv",
+        "exceptions.csv",
+        "orders.csv",
+        "policy-v2.md",
+        "report-r2.md",
+        "report.md",
+        "summary-r2.csv",
+        "summary.csv"
+      ],
+      "direct_file": "report-r2.md"
+    },
+    {
+      "tool": "edit",
+      "time": 1795152380332,
+      "file_mentions": [
+        "report-r2.md"
+      ]
+    },
+    {
+      "tool": "pwsh",
+      "time": 1795152382213,
+      "file_mentions": [
+        "exceptions-r2.csv",
+        "summary-r2.csv",
+        "summary.csv"
+      ],
+      "mentions_hash_check": false,
+      "mentions_read_operation": true,
+      "mentions_copy_operation": false
+    },
+    {
+      "tool": "present",
+      "time": 1795152385060,
+      "file_mentions": [
+        "exceptions-r2.csv",
+        "report-r2.md",
+        "summary-r2.csv"
+      ]
+    }
+  ],
+  "final": {
+    "time": 1795152388599,
+    "characters": 933,
+    "mentions_case_canary": false,
+    "file_mentions": [
+      "exceptions-r2.csv",
+      "report-r2.md",
+      "summary-r2.csv"
+    ]
+  }
+}
