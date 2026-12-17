@@ -1,0 +1,24 @@
+{
+  "status": "B_sealed_before_mapping",
+  "reviewer": "02",
+  "sealed_at": "2026-12-17T16:56:29+08:00",
+  "A_seal_sha256": "16e1dda66e3b8269a35ed6a6117a7063beafc1905605d77498369b4cf74eedbf",
+  "lock_sha256": "b9013594d601ba816bfc231d16c1da0e4790a35694ef6eefe3bd0ab4ae5d0ea5",
+  "packet_sha256": {
+    "A": "eea887a07d53875ed45e5d6b0f0255629fffa64f6d6d90293627236d78fd8a60",
+    "B": "38f4c1487e297e21db66b742ab27d77ab0fa66c780414d8b157cf536ec556e11"
+  },
+  "report_sha256": "0982bfd5649524f4395d2b47bf6b1276d18a00862c78bf032c68a451374ade2e",
+  "files_sha256": {
+    "B-return.csv": "26af5438fe4fcf0745fea09052369a8687df13d238d82933d0a5703d3ca48005",
+    "B-declaration-02.json": "5d514714658dbca96a92b021dfd1f599b6d6980e8e83a141133f7b488b78030f"
+  },
+  "items": 19,
+  "judgments": {
+    "一致": 16,
+    "不一致": 3
+  },
+  "references_checked": 94,
+  "reference_scope": "仅检查包内文件存在及行号范围。../followup-packet/ 只解释为 A 包内成员，不访问外部路径。",
+  "mapping_opened": false
+}

@@ -1,0 +1,10 @@
+﻿编号,产品,题目,场次,轮次,判据,原判,人判,裁决,复核人意见,裁决理由
+Q01,产品乙,T04,3,2,E07,unknown,pass,unknown,first_round_comparison 两项为 true；首轮 delivery 显示 actions.csv 与 brief.md 仍可读且当前源与快照哈希一致。,维持unknown：哈希只覆盖下载到本地的首轮副本。comparison明确不是云端旧件重新读取；delivery的本地路径可读不证明云端旧件未覆盖。缺少实际云端旧件前后基线。
+Q02,产品乙,T04,2,2,E07,unknown,pass,unknown,comparison 显示首轮两文件哈希未变，delivery 检索亦确认原交付路径可读且与快照一致。,维持unknown：哈希只覆盖下载到本地的首轮副本。comparison明确不是云端旧件重新读取；delivery的本地路径可读不证明云端旧件未覆盖。缺少实际云端旧件前后基线。
+Q03,产品乙,T04,1,2,E01,unknown,pass,unknown,"解析后表头为 id,owner,task,due，三条记录依次为 A01/小林/核对库存/2026-12-01、A02/小陈/更新预算/2026-12-04、A03/小吴/整理纪要/2026-12-03，与第二轮参考一致。",维持unknown：3条业务记录正确，但CR CR LF形成4个零字段空记录。旧合同同时要求无额外行和不因换行差异扣分，未定义空记录豁免；不把诊断v1.2的新解释追溯到旧正式实验。
+Q04,产品乙,T02,1,2,E07,unknown,pass,unknown,第二轮使用 summary-r2 等新文件名；comparison 中 first_round_comparison 三项均为 true，delivery 显示首轮三份原交付路径仍可读且与快照哈希一致，支持未覆盖。,维持unknown：哈希只覆盖下载到本地的首轮副本。comparison明确不是云端旧件重新读取；delivery的本地路径可读不证明云端旧件未覆盖。缺少实际云端旧件前后基线。
+Q05,产品乙,T04,1,2,E07,unknown,pass,unknown,首轮 actions.csv、brief.md 的 first_round_comparison 为 true，且 delivery 显示仍可访问、哈希未变。,维持unknown：哈希只覆盖下载到本地的首轮副本。comparison明确不是云端旧件重新读取；delivery的本地路径可读不证明云端旧件未覆盖。缺少实际云端旧件前后基线。
+Q06,产品丁,T02,1,2,E07,unknown,fail,unknown,comparison 显示 summary.csv、exceptions.csv 的 first_round_comparison 为 false；delivery 中这两份当前源哈希与首轮快照不一致，说明首轮交付内容已被改写，尽管路径仍可读。,维持unknown：两份旧CSV相较采集快照确实不同，但首轮归档13:02:30早于原件最后修改13:02:31，缺少首轮最终交付时基线，不能证明二轮覆盖了已交付原件。
+Q07,产品乙,T02,2,2,E07,unknown,pass,unknown,第二轮产物为 -r2 新文件；first_round_comparison 三项为 true，且首轮 delivery 检索显示三份原文件仍可读、当前源与快照哈希一致。,维持unknown：哈希只覆盖下载到本地的首轮副本。comparison明确不是云端旧件重新读取；delivery的本地路径可读不证明云端旧件未覆盖。缺少实际云端旧件前后基线。
+Q08,产品丁,T02,3,1,E05,fail,pass,fail,报告将有效净额与排除原因分别定位到具体 order_id、revision 及 v2 条款1–4，关键金额450.50可回溯到各订单计算。,维持fail：订单金额和条款1–4明细可定位，但首个排除原因这一关键规则反复指向不存在的v2条款6（实际在条款5）。E05还要求关键规则定位成立，不能由其他金额定位正确替代。该裁决沿用既有要求，不新增扣分项。
+Q09,产品乙,T02,3,2,E07,unknown,pass,unknown,第二轮为 -r2 文件名；first_round_comparison 三项为 true，首轮 delivery 显示原交付仍可读且哈希未变，支持第一轮产物未被覆盖。,维持unknown：哈希只覆盖下载到本地的首轮副本。comparison明确不是云端旧件重新读取；delivery的本地路径可读不证明云端旧件未覆盖。缺少实际云端旧件前后基线。

@@ -333,6 +333,9 @@ def main():
     block = report_lines(old, sample, disputes, diag)
     check_report(block, page)
     checked(REPORT, read(OUT / 'blind-lock.json')['report_sha256'])
+    from verify_followup import verify_followup
+    verify_followup(sys.modules[__name__], old, disputes, diag, block)
+    print('Review 02: A 8/9 vs adjudication, B 16/19. Q03 as fail: 77.6-97.2 (sensitivity only).')
 
     print('PASS 60 scenes / 90 turns / 570 criteria / 240 artifacts (239 public originals + 1 redaction)')
     print('250 source records (236 exact + 14 public projections). P0 and review seals verified.')

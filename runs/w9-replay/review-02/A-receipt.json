@@ -1,0 +1,19 @@
+{
+  "status": "A_original_preserved_declaration_pending",
+  "captured_at": "2026-12-17T16:38:58+08:00",
+  "return_sha256": "d6254e73462578dd181169d3e5bf350cf4ca8a808a7534e733e94ec311402cdd",
+  "size_bytes": 5434,
+  "packet_A_sha256": "eea887a07d53875ed45e5d6b0f0255629fffa64f6d6d90293627236d78fd8a60",
+  "lock_sha256": "b9013594d601ba816bfc231d16c1da0e4790a35694ef6eefe3bd0ab4ae5d0ea5",
+  "items": 9,
+  "judgments": {
+    "unknown": 7,
+    "fail": 2
+  },
+  "references_verified": 55,
+  "checks": "frozen columns, required fields, citation file paths, JSON fields, line bounds, E07 snapshot hashes, Q03 raw line endings",
+  "declaration_received": false,
+  "declaration_template_only": "declaration.txt",
+  "B_reviewed": false,
+  "mapping_opened": false
+}

@@ -42,6 +42,22 @@ class ReplayTests(unittest.TestCase):
         self.assertEqual(original[0], altered[0])
         self.assertNotEqual(original[1], altered[1])
 
+    def test_review_02_keeps_frozen_decisions(self):
+        from verify_followup import verify_followup
+        old, sample, decisions, diag, _ = self.data
+        before = deepcopy(old)
+        block = w.report_lines(old, sample, decisions, diag)
+        verify_followup(w, old, decisions, diag, block)
+        self.assertEqual(before, old)
+
+    def test_review_02_rejects_swapped_labels(self):
+        import verify_followup as follow
+        old, sample, decisions, diag, _ = self.data
+        block = w.report_lines(old, sample, decisions, diag)
+        with patch.dict(follow.LABELS, codex='产品乙', yuanbao='产品丙'):
+            with self.assertRaisesRegex(ValueError, 'formal'):
+                follow.verify_followup(w, old, decisions, diag, block)
+
     def test_inflated_human_coverage(self):
         report = w.REPORT.read_text('utf8').replace('517 项未人审', '0 项未人审')
         with patch.object(w, 'REPORT') as mock:

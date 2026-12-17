@@ -1,0 +1,25 @@
+{
+  "status": "A_sealed_B_ready_for_reviewer",
+  "reviewer": "02",
+  "source": "Declaration relayed by project owner, self-reported; no independent identity verification",
+  "completed_as_declared": "2026.12 东八区",
+  "precision": "month",
+  "timezone": "UTC+08:00",
+  "sealed_at": "2026-12-17T16:40:19+08:00",
+  "files_sha256": {
+    "A-return.csv": "d6254e73462578dd181169d3e5bf350cf4ca8a808a7534e733e94ec311402cdd",
+    "A-receipt.json": "aab8ae881483b43232deb63a62c575c2cdd2d76ca439fa626fcc2d73df18e404",
+    "SHA256SUMS.txt": "c3a990cc06a76f25113f3f6e036b15fb2be11222eaeba1996ccfde1775be5cef",
+    "A-declaration-02.txt": "9e6130903e85a4c13cb0601a269ce1e2406a07138780d58564aca53c89eb1e6b"
+  },
+  "lock_sha256": "b9013594d601ba816bfc231d16c1da0e4790a35694ef6eefe3bd0ab4ae5d0ea5",
+  "packet_sha256": {
+    "A": "eea887a07d53875ed45e5d6b0f0255629fffa64f6d6d90293627236d78fd8a60",
+    "B": "38f4c1487e297e21db66b742ab27d77ab0fa66c780414d8b157cf536ec556e11"
+  },
+  "report_sha256": "0982bfd5649524f4395d2b47bf6b1276d18a00862c78bf032c68a451374ade2e",
+  "A_items": 9,
+  "B_items": 19,
+  "mapping_opened": false,
+  "B_sent_by_assistant": false
+}

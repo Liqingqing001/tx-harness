@@ -2,9 +2,9 @@
 作者：Li Qing 李晴（Liqingqing001）
 仓库：https://github.com/Liqingqing001/tx-harness
 
-**12 月 17 日 · [五款主报告与 W9 人审覆盖](reports/2026-12-17-main.md)**　[全链复算](runs/w9-replay/README.md) · [9 项分歧逐条查证](runs/w9-replay/disputes.md) · [答辩准备](reports/2026-12-17-defense.md)
+**12 月 17 日 · [五款主报告与 W9 人审覆盖](reports/2026-12-17-reviewed.md)**　[全链复算](runs/w9-replay/README.md) · [9 项分歧逐条查证](runs/w9-replay/disputes.md) · [答辩准备](reports/2026-12-17-defense.md)
 
-在仓库根目录运行 `python -X utf8 -B scripts/replay_w9.py`。Windows 新克隆请关闭自动换行转换，见复算说明。正式 570 项中人审 53 项，517 项未逐项人审。匿名派生报告复查与口头答辩待完成。
+在仓库根目录运行 `python -X utf8 -B scripts/replay_w9.py`。Windows 新克隆请关闭自动换行转换，见复算说明。正式 570 项中人审 53 项，517 项未逐项人审。[02 号复查](runs/w9-replay/review-02/README.md)已完成，五款得分不变，个人口头答辩待完成。
 
 截至 11 月 24 日，60/60 场、90/90 轮正式实验已完成，570 项匿名复评与分歧裁决已封存。另有 20 场校准试跑。[11 月正式结果](reports/2026-11-24-final.md) · [逐轮验收](runs/formal-v1.1/2026-11-23-rounds.csv) · [最终评分](runs/formal-v1.1/review-2026-11-24/scorecard.md) · [分歧裁决](runs/formal-v1.1/review-2026-11-24/adjudications.csv)
 

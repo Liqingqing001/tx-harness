@@ -1,6 +1,6 @@
 # 从原件到五款分数
 
-[合并主报告](../../reports/2026-12-17-main.md) · [9 项逐条查证](disputes.md) · [演示与答辩](../../reports/2026-12-17-defense.md) · [老师的要求](https://github.com/Liqingqing001/tx-harness/issues/3)
+[合并主报告](../../reports/2026-12-17-reviewed.md) · [9 项逐条查证](disputes.md) · [演示与答辩](../../reports/2026-12-17-defense.md) · [老师的要求](https://github.com/Liqingqing001/tx-harness/issues/3)
 
 在仓库根目录用 Python 3.10+ 运行。仅标准库，离线、只读，校验失败返回非零。Windows 新克隆建议用 `git -c core.autocrlf=false clone https://github.com/Liqingqing001/tx-harness.git` 保留原始换行。
 
@@ -35,4 +35,4 @@ python -X utf8 -B scripts/replay_w9.py --run D04-workbuddy-A2
 2. B 包提供匿名主报告、570 项正式记录、20 项诊断、9 项对照及个案材料。核查 19 行，复核报告时可见结论，仍隐藏产品名。不得回改 A 表。
 3. 收回 B 表和声明并封存后，按私下映射对照，记录分歧和是否修订。只对复核人实际检查的内容作声明。旧结果已公开，存在文风、数值与历史记忆造成的识别风险。
 
-以上为准备记录，未收到本次人审意见。可运行 `python -X utf8 -B scripts/test_replay_w9.py` 验证复算器拒绝错项、错分和错引用。
+[02 号两阶段回表与处理结果](review-02/README.md)已归档。复算命令同时核对冻结原版、匿名表、回表摘要、修订版分数及空行判失败的影响。可运行 `python -X utf8 -B scripts/test_replay_w9.py` 验证复算器拒绝错项、错分和错引用。
